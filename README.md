@@ -46,7 +46,10 @@ small $N$ most of it is the expansion on the processor); skew-symmetric $N = 121
 | `MANIFEST.sha256` | hashes of `src/` and `data/`; the files in `src/` are byte-identical to those of the published runs |
 
 The CUDA C++ kernels are compiled at run time and launched with CuPy. The soundness of every pruning test is proved in
-Lean 4 (Palomar registry entry PALOMAR-2026-12-20-000063).
+Lean 4, in the development that is
+[Palomar registry entry PALOMAR-2026-12-20-000063](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000063&version=1).
+The proofs cover the mathematics of the tests; that the kernels implement them as stated is checked by tests and
+comparisons with independent programs, not by the proof assistant.
 
 ## Citation
 
