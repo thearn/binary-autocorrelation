@@ -37,13 +37,18 @@ small $N$ most of it is the expansion on the processor); skew-symmetric $N = 121
 
 | path | what |
 |---|---|
-| `search.py` | the two drivers; `record()` is the driver of the published general runs, with a progress hook added |
+| `search.py` | the two drivers; `record()` is the driver of the paper's general runs, with a progress hook added |
 | `src/general_gpu2.py`, `src/general_gpu3.py` | general search: frontier, symmetry leaders, expansion, and the CUDA kernel with the box and trellis certificates |
 | `src/skew_bits.py`, `src/skew.py`, `src/skew_bb.c` | skew-symmetric search: CUDA kernel with the box certificate; frontier and tables (`skew_bb.c` is compiled with gcc on first use into `build/`) |
-| `data/general-options.json` | the kernel options of the published general runs |
+| `data/general-options.json` | the kernel options of the scaling series $N = 40$–66 |
 | `data/best-known.json` | the target energy of each search, with a sequence attaining it |
 | `data/skew-optima-pm2016.json` | skew-symmetric optima of Packebusch and Mertens (2016), read by `src/skew.py` |
-| `MANIFEST.sha256` | hashes of `src/` and `data/`; the files in `src/` are byte-identical to those of the published runs |
+| `MANIFEST.sha256` | hashes of `src/` and `data/` |
+
+The general code is byte-identical to that of the paper's scaling series ($N = 40$–66), and the skew-symmetric
+code to that of the $N = 121$ and $N = 125$ searches. The general searches at $N = 67$–71 ran earlier versions of the
+same kernel; for example, the $N = 70$ search used the threshold from the energy modulo 4 only, so its threshold was
+291 where this code uses 287.
 
 The CUDA C++ kernels are compiled at run time and launched with CuPy. The soundness of every pruning test is proved in
 Lean 4, in the development that is

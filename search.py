@@ -5,9 +5,9 @@ src/general_gpu3.py). skew_search(N): no skew-symmetric sequence of odd length N
 skew-symmetric value (src/skew_bits.py). Both write their progress to a file after every chunk (general) or part
 (skew) and resume from it, so a search interrupted by a lost session continues where it stopped.
 
-The kernels in src/ are byte-identical to those of the published runs (see MANIFEST.sha256). record(), _locate() and
-_energy_rows() below are copied from the driver of the published general runs; the only change is the on_chunk
-progress hook.
+The general code in src/ is byte-identical to that of the paper's scaling series (N = 40-66), the skew-symmetric code
+to that of the N = 121 and 125 searches (see MANIFEST.sha256). record(), _locate() and _energy_rows() below are
+copied from the driver of the paper's general runs; the only change is the on_chunk progress hook.
 """
 import json
 import os
