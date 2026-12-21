@@ -1,1249 +1,992 @@
 {
- "note": "Energies of the best known sequences. 'runs' is the run-length encoding of a sequence of that energy starting with +1 (energies recomputed from the sequences). Source of the sequences: J. Knauer, merit factor records (2004).",
- "general": {
-  "4": {
-   "E": 2,
-   "runs": "3 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "6": {
-   "E": 7,
-   "runs": "4 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "7": {
-   "E": 3,
-   "runs": "3 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "8": {
-   "E": 8,
-   "runs": "4 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "9": {
-   "E": 12,
-   "runs": "4 2 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "10": {
-   "E": 13,
-   "runs": "5 2 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "11": {
-   "E": 5,
-   "runs": "3 3 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "12": {
-   "E": 10,
-   "runs": "5 2 2 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "13": {
-   "E": 6,
-   "runs": "5 2 2 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "14": {
-   "E": 19,
-   "runs": "6 2 2 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "15": {
-   "E": 15,
-   "runs": "5 2 2 2 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "16": {
-   "E": 24,
-   "runs": "6 3 2 2 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "17": {
-   "E": 32,
-   "runs": "4 2 2 1 2 1 1 1 1 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "18": {
-   "E": 25,
-   "runs": "5 1 1 2 1 1 3 2 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "19": {
-   "E": 29,
-   "runs": "4 1 1 1 1 4 2 2 1 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "20": {
-   "E": 26,
-   "runs": "5 1 1 3 1 1 2 3 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "21": {
-   "E": 26,
-   "runs": "2 7 2 2 1 1 1 1 1 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "22": {
-   "E": 39,
-   "runs": "6 3 2 1 1 1 1 1 2 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "23": {
-   "E": 47,
-   "runs": "8 3 2 1 1 1 1 2 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "24": {
-   "E": 36,
-   "runs": "2 2 3 6 1 1 1 1 1 2 1 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "25": {
-   "E": 36,
-   "runs": "3 3 7 1 1 1 1 2 1 2 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "26": {
-   "E": 45,
-   "runs": "6 3 2 3 1 1 1 1 1 2 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "27": {
-   "E": 37,
-   "runs": "3 4 3 1 3 1 3 1 2 1 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "28": {
-   "E": 50,
-   "runs": "3 4 3 1 3 1 3 1 2 1 1 2 1 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "29": {
-   "E": 62,
-   "runs": "3 2 3 7 1 1 1 1 1 2 1 2 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "30": {
-   "E": 59,
-   "runs": "5 5 1 2 1 2 1 1 1 1 1 3 2 3 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "31": {
-   "E": 67,
-   "runs": "7 3 3 2 2 1 2 2 1 1 1 1 2 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "32": {
-   "E": 64,
-   "runs": "7 1 1 1 2 1 1 1 1 3 3 2 2 1 2 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "33": {
-   "E": 64,
-   "runs": "7 4 2 1 1 2 1 1 1 1 1 1 1 2 2 2 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "34": {
-   "E": 65,
-   "runs": "8 4 2 1 1 2 1 1 1 1 1 1 1 2 2 2 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "35": {
-   "E": 73,
-   "runs": "7 1 2 2 1 2 2 1 1 1 1 2 1 1 1 1 3 3 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "36": {
-   "E": 82,
-   "runs": "3 6 3 2 3 1 1 1 3 1 2 1 2 1 1 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "37": {
-   "E": 86,
-   "runs": "8 4 4 2 1 1 2 1 1 1 1 1 1 2 2 2 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "38": {
-   "E": 87,
-   "runs": "8 4 4 2 1 1 2 1 1 1 1 1 1 1 2 2 2 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "39": {
-   "E": 99,
-   "runs": "8 2 1 2 1 1 2 1 2 3 4 3 2 1 1 1 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "40": {
-   "E": 108,
-   "runs": "2 1 3 1 3 1 3 4 1 3 4 3 1 1 2 1 1 2 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "41": {
-   "E": 108,
-   "runs": "3 4 3 1 1 1 1 1 1 2 2 2 2 8 1 2 1 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "42": {
-   "E": 101,
-   "runs": "2 1 1 2 1 1 2 1 1 3 4 3 1 4 3 1 3 1 3 1 3",
-   "source": "optimum, published exhaustive searches"
-  },
-  "43": {
-   "E": 109,
-   "runs": "3 1 2 2 1 1 2 1 2 7 1 1 1 1 1 2 3 4 2 3 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "44": {
-   "E": 122,
-   "runs": "2 5 5 2 2 5 1 4 1 3 1 2 1 1 1 2 2 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "45": {
-   "E": 118,
-   "runs": "8 2 1 2 1 1 2 1 2 3 1 2 3 4 3 2 1 1 1 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "46": {
-   "E": 131,
-   "runs": "8 2 3 4 3 1 2 3 1 2 1 1 2 1 2 2 1 1 1 1 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "47": {
-   "E": 135,
-   "runs": "9 2 3 4 3 1 2 3 1 2 1 1 2 1 2 2 1 1 1 1 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "48": {
-   "E": 140,
-   "runs": "2 4 4 2 2 3 2 1 2 1 1 3 2 1 2 1 1 1 1 1 1 8 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "49": {
-   "E": 136,
-   "runs": "3 3 3 7 3 1 3 2 2 1 3 1 2 1 1 1 1 1 2 1 2 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "50": {
-   "E": 153,
-   "runs": "2 4 1 1 4 1 1 4 2 2 1 1 4 2 2 1 1 3 1 3 1 5 1 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "51": {
-   "E": 153,
-   "runs": "2 3 4 3 2 1 1 1 1 4 1 3 1 3 1 1 6 2 1 2 1 1 2 1 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "52": {
-   "E": 166,
-   "runs": "2 3 3 3 2 1 3 2 2 1 3 1 1 1 1 1 2 1 2 1 2 1 6 1 1 5",
-   "source": "optimum, published exhaustive searches"
-  },
-  "53": {
-   "E": 170,
-   "runs": "2 2 11 4 4 2 2 2 2 1 1 2 1 1 2 1 1 1 1 1 1 1 1 1 2 2 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "54": {
-   "E": 175,
-   "runs": "2 9 2 2 2 4 3 3 1 1 3 1 1 1 2 2 2 1 1 1 1 2 1 1 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "55": {
-   "E": 171,
-   "runs": "9 2 1 2 1 2 3 2 1 2 1 1 4 3 2 1 2 3 3 2 1 1 1 1 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "56": {
-   "E": 192,
-   "runs": "7 6 1 2 2 3 1 1 2 3 2 4 1 1 1 1 1 3 2 1 1 2 1 2 2 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "57": {
-   "E": 188,
-   "runs": "3 3 2 3 2 6 3 1 1 1 1 1 2 7 1 2 1 1 1 1 2 2 1 2 2 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "58": {
-   "E": 197,
-   "runs": "6 1 3 2 1 2 3 1 2 1 1 1 1 1 1 3 1 1 2 3 4 1 2 2 1 1 2 1 2 4 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "59": {
-   "E": 205,
-   "runs": "7 7 2 4 1 2 2 4 2 1 1 2 2 3 1 1 2 2 1 1 1 1 1 2 1 1 1 1 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "60": {
-   "E": 218,
-   "runs": "2 2 2 1 1 2 2 2 3 1 1 2 4 2 1 1 3 1 1 1 1 1 4 1 2 1 1 1 6 7",
-   "source": "optimum, published exhaustive searches"
-  },
-  "61": {
-   "E": 226,
-   "runs": "3 1 4 1 6 2 3 3 1 2 1 1 1 1 1 1 3 1 1 1 2 1 2 5 6 2 1 2 1 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "62": {
-   "E": 235,
-   "runs": "2 2 1 2 2 2 1 1 5 1 2 1 1 4 5 1 1 1 7 1 1 1 1 1 2 3 2 3 2 3",
-   "source": "optimum, published exhaustive searches"
-  },
-  "63": {
-   "E": 207,
-   "runs": "2 2 1 2 2 2 1 1 5 1 2 1 1 4 5 1 1 1 7 1 1 1 1 1 2 3 2 3 2 3 1",
-   "source": "optimum, published exhaustive searches"
-  },
-  "64": {
-   "E": 208,
-   "runs": "2 1 2 2 1 2 2 1 2 7 1 1 1 1 1 5 1 1 1 2 1 1 4 3 1 1 1 4 2 2 3 2 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "65": {
-   "E": 240,
-   "runs": "3 2 3 2 2 4 1 1 1 3 4 1 1 2 1 1 1 5 1 1 1 1 1 7 2 1 2 2 1 2 2 1 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "66": {
-   "E": 257,
-   "runs": "2 4 5 4 2 2 2 1 1 1 1 1 1 1 1 1 2 2 2 11 2 2 2 1 1 2 1 1 1 2 1 1 2",
-   "source": "optimum, published exhaustive searches"
-  },
-  "67": {
-   "E": 241,
-   "runs": "11 4 1 2 3 2 3 4 4 1 1 2 1 1 2 1 2 2 1 2 3 1 1 2 1 1 1 1 1 1 1 1 1 1",
-   "source": "optimum, proved by this search (paper)"
-  },
-  "68": {
-   "E": 250,
-   "runs": "10 1 1 4 1 1 2 1 1 1 1 1 2 2 1 2 3 2 1 2 2 1 1 1 3 1 1 3 4 2 2 3 3 1",
-   "source": "optimum, proved by this search (paper)"
-  },
-  "69": {
-   "E": 274,
-   "runs": "11 1 1 4 1 1 2 1 1 1 1 1 2 2 1 2 3 2 1 2 2 1 1 1 3 1 1 3 4 2 2 3 3 1",
-   "source": "optimum, proved by this search (paper)"
-  },
-  "70": {
-   "E": 295,
-   "runs": "2 4 1 2 4 4 1 2 4 1 7 2 2 2 2 1 1 1 1 1 3 1 1 2 3 1 1 2 1 1 2 3 1 1 2",
-   "source": "optimum, proved by this search (paper)"
-  },
-  "71": {
-   "E": 275,
-   "runs": "2 4 1 2 4 4 1 2 4 1 7 2 2 2 2 1 1 1 1 1 3 1 1 2 3 1 1 2 1 1 2 3 1 1 2 1",
-   "source": "optimum, proved by this search (paper)"
-  },
-  "72": {
-   "E": 300,
-   "runs": "2 2 2 4 2 2 2 2 1 2 4 1 2 2 1 1 5 1 1 7 1 4 4 4 1 1 1 4 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "73": {
-   "E": 308,
-   "runs": "4 7 3 2 2 3 1 7 1 4 1 1 2 1 2 1 1 1 3 1 1 2 2 1 1 3 2 1 1 3 2 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "74": {
-   "E": 341,
-   "runs": "3 2 4 2 2 1 2 5 1 5 1 2 2 1 1 1 1 2 2 4 1 2 1 1 1 1 2 1 3 5 1 1 4 1 1 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "75": {
-   "E": 329,
-   "runs": "7 1 1 1 5 1 1 1 1 4 4 3 3 2 1 1 1 1 4 3 1 3 2 2 2 1 3 2 1 2 1 2 1 2 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "76": {
-   "E": 334,
-   "runs": "7 1 1 1 5 1 1 1 1 4 4 3 3 2 1 1 1 1 4 3 1 3 2 2 2 1 3 2 1 2 1 2 1 2 2 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "77": {
-   "E": 358,
-   "runs": "5 1 2 1 7 4 1 1 2 1 2 2 1 1 2 2 2 1 3 2 2 4 2 3 4 1 1 2 1 1 1 1 1 3 3 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "78": {
-   "E": 347,
-   "runs": "5 3 3 3 1 3 3 3 1 1 9 2 1 2 2 1 2 1 2 1 1 1 2 1 2 3 1 2 1 1 1 1 3 2 1 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "79": {
-   "E": 339,
-   "runs": "7 2 2 1 2 2 1 2 1 2 1 3 3 1 2 6 1 1 1 1 2 1 1 2 1 1 1 2 2 3 2 1 1 1 1 1 1 1 1 4 3 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "80": {
-   "E": 352,
-   "runs": "11 1 1 6 4 1 1 3 1 2 2 1 1 1 1 3 2 1 1 3 3 3 2 2 2 2 1 1 2 1 1 1 1 2 2 1 1 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "81": {
-   "E": 372,
-   "runs": "2 4 1 1 1 1 3 3 3 7 1 1 1 1 1 1 2 1 1 5 1 4 2 1 1 2 1 1 3 1 5 2 1 2 2 2 2 3 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "82": {
-   "E": 377,
-   "runs": "8 6 1 3 4 3 4 1 3 1 3 1 2 1 3 2 1 1 1 1 3 3 1 1 1 1 2 3 1 2 2 1 1 2 1 2 1 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "83": {
-   "E": 377,
-   "runs": "3 2 3 6 3 3 2 3 1 1 7 2 6 1 1 1 1 2 2 1 1 1 1 1 4 1 2 2 1 2 1 2 1 1 1 1 2 1 2 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "84": {
-   "E": 430,
-   "runs": "2 2 1 2 2 1 2 2 1 7 5 2 6 3 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 4 1 2 1 1 1 2 1 2 1 4 2 3 2 3",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "85": {
-   "E": 414,
-   "runs": "2 1 3 1 3 2 3 3 1 3 1 6 1 3 4 4 3 1 1 6 3 1 2 1 2 5 1 1 2 1 2 1 1 1 1 2 1 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "86": {
-   "E": 439,
-   "runs": "3 1 2 1 3 3 1 2 1 3 6 1 6 1 1 2 3 1 2 2 1 1 2 2 1 4 1 1 1 1 2 4 1 3 4 2 1 1 1 3 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "87": {
-   "E": 431,
-   "runs": "9 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 4 7 4 3 2 1 1 2 3 1 2 1 2 2 1 2 1 1 2 1 1 2 2 2 3 2 2 2 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "88": {
-   "E": 448,
-   "runs": "9 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 4 7 4 3 2 1 1 2 3 1 2 1 2 2 1 2 1 1 2 1 1 2 2 2 3 2 2 2 2 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "89": {
-   "E": 432,
-   "runs": "10 2 1 2 1 2 1 2 4 2 1 2 1 3 2 1 2 5 2 2 3 4 1 1 2 1 1 1 1 2 1 1 3 3 2 1 1 1 1 3 1 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "90": {
-   "E": 453,
-   "runs": "10 2 1 2 1 2 1 2 4 2 1 2 1 3 2 1 2 5 2 2 3 4 1 1 2 1 1 1 1 2 1 1 3 3 2 1 1 1 1 3 1 1 1 1 1 3",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "91": {
-   "E": 477,
-   "runs": "2 1 2 1 4 1 6 1 1 2 2 1 1 2 1 1 1 1 1 2 1 1 3 2 1 2 2 2 3 2 1 4 7 4 2 4 1 1 1 1 3 1 1 3 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "92": {
-   "E": 498,
-   "runs": "12 6 5 1 1 3 2 2 2 2 2 3 1 1 1 1 1 1 1 2 1 1 2 1 1 1 1 2 2 1 1 2 2 1 2 1 1 2 3 3 3 3 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "93": {
-   "E": 486,
-   "runs": "13 6 5 1 1 3 2 2 2 2 2 3 1 1 1 1 1 1 1 2 1 1 2 1 1 1 1 2 2 1 1 2 2 1 2 1 1 2 3 3 3 3 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "94": {
-   "E": 499,
-   "runs": "13 6 5 1 1 3 2 2 2 2 2 3 1 1 1 1 1 1 1 2 1 1 2 1 1 1 1 2 2 1 1 2 2 1 2 1 1 2 3 3 3 3 2 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "95": {
-   "E": 479,
-   "runs": "3 2 2 3 2 2 3 5 8 1 1 5 1 1 1 3 5 1 1 1 2 1 5 1 1 1 4 1 1 1 1 1 1 2 1 1 1 2 1 2 2 2 1 2 2 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "96": {
-   "E": 520,
-   "runs": "3 15 1 1 4 6 4 3 3 3 2 1 1 1 2 1 1 2 1 1 1 1 1 1 1 1 1 1 2 2 1 2 1 1 2 2 2 1 1 2 2 2 2 2 2 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "97": {
-   "E": 536,
-   "runs": "5 1 1 1 4 1 5 3 2 1 1 3 2 2 2 1 1 3 2 1 4 3 1 2 1 1 3 2 1 4 2 2 2 1 4 2 1 2 1 1 1 3 1 1 5 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "98": {
-   "E": 545,
-   "runs": "4 15 1 1 4 6 4 3 3 3 2 1 1 1 2 1 1 2 1 1 1 1 1 1 1 1 1 1 2 2 1 2 1 1 2 2 2 1 1 2 2 2 2 2 2 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "99": {
-   "E": 577,
-   "runs": "5 2 5 5 2 1 2 2 1 2 10 3 1 1 2 2 4 1 1 2 2 4 1 2 1 1 1 1 1 1 1 1 2 3 2 3 2 1 1 1 2 1 1 1 2 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "100": {
-   "E": 578,
-   "runs": "6 2 5 5 2 1 2 2 1 2 10 3 1 1 2 2 4 1 1 2 2 4 1 2 1 1 1 1 1 1 1 1 2 3 2 3 2 1 1 1 2 1 1 1 2 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "101": {
-   "E": 578,
-   "runs": "6 2 5 5 2 1 2 2 1 2 10 3 1 1 2 2 4 1 1 2 2 4 1 2 1 1 1 1 1 1 1 1 2 3 2 3 2 1 1 1 2 1 1 1 2 2 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "102": {
-   "E": 567,
-   "runs": "3 5 6 4 2 4 3 3 1 1 1 2 1 2 2 1 1 1 1 1 3 1 1 1 2 2 2 2 3 2 2 1 1 2 1 9 1 2 1 1 1 1 2 1 1 1 1 2 1 3 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "103": {
-   "E": 555,
-   "runs": "2 4 5 2 6 8 1 2 2 2 2 1 3 1 1 1 2 2 5 1 1 1 2 2 5 1 3 2 2 2 3 1 1 1 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "104": {
-   "E": 612,
-   "runs": "3 4 5 2 6 8 1 2 2 2 2 1 3 1 1 1 2 2 5 1 1 1 2 2 5 1 3 2 2 2 3 1 1 1 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "105": {
-   "E": 620,
-   "runs": "10 1 2 1 1 1 2 1 1 2 1 4 1 1 2 1 3 1 1 2 1 3 2 2 2 1 2 2 3 2 2 2 1 3 4 1 3 4 1 1 3 4 5 3 1 1 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "106": {
-   "E": 701,
-   "runs": "5 1 2 2 6 5 5 1 2 2 2 4 5 1 5 1 1 2 2 4 1 1 1 3 1 1 1 2 1 1 2 2 2 3 1 1 1 2 1 1 1 2 1 1 1 1 2 2 3 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "107": {
-   "E": 677,
-   "runs": "2 2 7 3 1 1 8 3 1 1 1 1 2 2 4 1 1 3 3 4 2 2 2 1 1 2 1 2 1 4 1 1 2 2 6 1 2 1 1 1 1 1 1 4 1 2 1 1 1 1 1 2 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "108": {
-   "E": 702,
-   "runs": "3 3 4 1 1 1 1 1 1 2 4 3 1 1 4 1 1 1 1 1 3 3 2 2 2 2 5 1 1 1 2 2 2 2 2 1 2 1 7 1 1 4 1 2 1 1 2 8 1 1 2 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "109": {
-   "E": 662,
-   "runs": "3 3 4 1 1 1 1 1 1 2 4 3 1 1 4 1 1 1 1 1 3 3 2 2 2 2 5 1 1 1 2 2 2 2 2 1 2 1 7 1 1 4 1 2 1 1 2 8 1 1 2 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "110": {
-   "E": 723,
-   "runs": "2 7 7 1 2 4 1 2 2 4 1 1 3 3 1 1 1 1 3 3 3 2 2 2 1 2 1 2 1 6 1 2 1 4 1 1 2 2 3 1 1 2 3 1 1 1 1 1 2 1 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "111": {
-   "E": 687,
-   "runs": "2 1 1 1 1 3 2 3 3 3 1 3 2 1 1 1 1 1 3 5 1 1 4 2 1 1 3 3 2 1 2 1 4 2 1 1 4 1 1 1 2 1 7 2 1 3 1 2 1 2 1 2 2 1 6 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "112": {
-   "E": 788,
-   "runs": "3 4 3 1 3 4 4 3 1 3 2 1 1 1 1 1 1 1 1 1 1 3 3 4 1 2 2 2 3 1 1 2 1 2 1 12 2 1 3 1 2 1 1 2 1 1 2 1 3 1 2 1 1 2 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "113": {
-   "E": 752,
-   "runs": "4 5 5 5 1 2 2 1 4 2 1 2 1 2 1 2 12 1 2 2 2 3 1 1 1 1 1 1 1 1 1 1 2 3 3 3 2 1 1 3 2 3 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "114": {
-   "E": 817,
-   "runs": "4 5 1 1 3 1 2 2 1 2 5 1 2 2 1 1 1 1 2 2 6 1 1 1 2 4 2 1 1 2 5 1 1 1 1 2 2 6 2 3 1 1 1 2 3 2 3 1 4 1 1 1 2 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "115": {
-   "E": 745,
-   "runs": "5 5 1 1 1 3 5 1 4 5 3 1 1 1 2 2 1 1 3 1 2 1 2 2 2 2 2 2 2 3 3 1 4 2 5 1 2 1 1 1 2 1 1 3 1 1 1 2 1 5 1 1 1 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "116": {
-   "E": 814,
-   "runs": "5 5 1 1 1 3 5 1 4 5 3 1 1 1 2 2 1 1 3 1 2 1 2 2 2 2 2 2 2 3 3 1 4 2 5 1 2 1 1 1 2 1 1 3 1 1 1 2 1 5 1 1 1 2 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "117": {
-   "E": 786,
-   "runs": "3 7 1 1 7 3 1 2 1 1 1 2 2 1 1 1 1 1 3 3 2 2 2 4 2 4 1 1 2 2 1 1 2 2 2 2 1 2 1 7 2 5 3 1 2 1 1 1 1 1 4 1 1 1 1 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "118": {
-   "E": 847,
-   "runs": "3 1 2 1 6 1 4 1 2 1 2 2 1 2 3 4 1 1 1 2 1 1 1 1 3 1 4 1 1 1 3 2 1 5 1 1 3 1 6 5 1 1 2 1 2 3 2 3 3 1 1 3 1 1 1 1 3 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "119": {
-   "E": 835,
-   "runs": "3 1 2 1 6 1 4 1 2 1 2 2 1 2 3 4 1 1 1 2 1 1 1 1 3 1 4 1 1 1 3 2 1 5 1 1 3 1 6 5 1 1 2 1 2 3 2 3 3 1 1 3 1 1 1 1 3 3 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "120": {
-   "E": 872,
-   "runs": "9 1 1 9 1 1 3 4 2 1 1 3 2 1 2 3 1 1 2 1 2 1 2 2 3 2 2 1 2 2 3 3 4 1 2 3 2 1 4 2 1 1 2 1 4 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "121": {
-   "E": 844,
-   "runs": "9 1 1 9 1 1 3 4 2 1 1 3 2 1 2 3 1 1 2 1 2 1 2 2 3 2 2 1 2 2 3 3 4 1 2 3 2 1 4 2 1 1 2 1 4 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "122": {
-   "E": 885,
-   "runs": "9 1 1 9 1 1 3 4 2 1 1 3 2 1 2 3 1 1 2 1 2 1 2 2 3 2 2 1 2 2 3 3 4 1 2 3 2 1 4 2 1 1 2 1 4 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "123": {
-   "E": 893,
-   "runs": "2 2 1 2 2 1 1 3 1 1 3 1 1 2 5 3 3 1 1 2 3 1 6 2 1 1 1 1 1 2 1 1 1 1 6 7 2 1 1 1 1 3 1 2 4 1 2 1 2 1 1 1 2 4 1 4 1 4 2 3 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "124": {
-   "E": 922,
-   "runs": "1 2 2 1 2 2 1 1 3 1 1 3 1 1 2 5 3 3 1 1 2 3 1 6 2 1 1 1 1 1 2 1 1 1 1 6 7 2 1 1 1 1 3 1 2 4 1 2 1 2 1 1 1 2 4 1 4 1 4 2 3 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "125": {
-   "E": 846,
-   "runs": "3 3 4 4 1 1 1 1 1 4 2 3 1 1 1 1 8 2 3 3 1 4 1 1 3 2 2 2 2 2 1 4 1 1 3 1 2 1 2 2 1 1 1 1 1 1 6 1 2 2 1 1 7 1 1 2 1 1 2 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "126": {
-   "E": 875,
-   "runs": "4 3 4 4 1 1 1 1 1 4 2 3 1 1 1 1 8 2 3 3 1 4 1 1 3 2 2 2 2 2 1 4 1 1 3 1 2 1 2 2 1 1 1 1 1 1 6 1 2 2 1 1 7 1 1 2 1 1 2 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "127": {
-   "E": 887,
-   "runs": "5 3 2 3 1 3 2 6 3 2 8 4 1 3 3 4 2 1 1 5 1 3 1 1 1 4 2 1 1 2 1 2 1 3 1 1 2 1 1 1 1 1 1 2 2 1 2 1 1 1 1 2 2 1 3 1 2 2 1 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "128": {
-   "E": 932,
-   "runs": "5 3 2 3 1 3 2 6 3 2 8 4 1 3 3 4 2 1 1 5 1 3 1 1 1 4 2 1 1 2 1 2 1 3 1 1 2 1 1 1 1 1 1 2 2 1 2 1 1 1 1 2 2 1 3 1 2 2 1 2 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "129": {
-   "E": 920,
-   "runs": "3 3 2 3 5 3 2 3 2 2 3 2 1 1 1 4 7 1 10 1 1 1 2 1 3 5 1 1 1 1 1 1 1 1 3 1 1 1 1 1 2 1 1 5 2 1 2 2 2 1 2 2 1 2 1 1 1 2 1 2 2 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "130": {
-   "E": 945,
-   "runs": "4 3 2 3 5 3 2 3 2 2 3 2 1 1 1 4 7 1 10 1 1 1 2 1 3 5 1 1 1 1 1 1 1 1 3 1 1 1 1 1 2 1 1 5 2 1 2 2 2 1 2 2 1 2 1 1 1 2 1 2 2 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "131": {
-   "E": 913,
-   "runs": "6 3 6 3 11 3 2 3 1 3 2 3 3 4 2 3 3 1 2 1 3 3 1 2 1 2 2 1 1 2 1 2 1 2 2 1 3 1 2 2 1 2 1 1 1 1 1 1 1 1 1 2 1 2 1 1 1 1 2 1 2 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "132": {
-   "E": 1014,
-   "runs": "6 3 6 3 11 3 2 3 1 3 2 3 3 4 2 3 3 1 2 1 3 3 1 2 1 2 2 1 1 2 1 2 1 2 2 1 3 1 2 2 1 2 1 1 1 1 1 1 1 1 1 2 1 2 1 1 1 1 2 1 2 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "133": {
-   "E": 1010,
-   "runs": "4 2 2 1 10 1 1 2 5 1 1 3 2 2 2 1 1 5 1 1 4 3 3 3 1 2 1 1 4 3 1 2 1 2 1 2 1 1 4 1 1 1 4 2 2 2 1 4 1 1 1 2 4 1 1 1 1 1 1 1 1 3 2 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "134": {
-   "E": 1063,
-   "runs": "7 3 2 2 3 2 2 7 5 5 1 1 1 5 1 2 4 1 2 1 2 1 4 2 2 2 1 1 3 3 3 1 1 2 3 1 1 1 5 1 1 1 2 1 1 1 2 1 1 1 1 1 2 2 2 1 2 2 2 1 2 1 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "135": {
-   "E": 1027,
-   "runs": "2 1 1 1 1 1 2 1 2 2 2 1 2 2 2 1 1 1 1 1 2 1 1 1 2 1 1 1 5 1 1 1 3 2 1 1 3 3 3 1 1 2 2 2 4 1 2 1 2 1 4 2 1 5 1 1 1 5 5 7 2 2 3 2 2 3 7 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "136": {
-   "E": 1076,
-   "runs": "2 1 1 2 1 1 1 2 1 1 1 1 2 1 1 1 1 1 2 2 2 2 2 1 2 1 4 1 2 1 1 2 2 1 1 2 3 1 1 1 1 1 1 1 1 1 1 2 12 1 2 4 2 4 3 1 1 3 3 2 2 2 2 7 6 5 4 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "137": {
-   "E": 1052,
-   "runs": "1 2 1 1 2 1 1 1 2 1 1 1 1 2 1 1 1 1 1 2 2 2 2 2 1 2 1 4 1 2 1 1 2 2 1 1 2 3 1 1 1 1 1 1 1 1 1 1 2 12 1 2 4 2 4 3 1 1 3 3 2 2 2 2 7 6 5 4 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "138": {
-   "E": 1117,
-   "runs": "3 5 13 3 5 9 2 2 1 1 2 2 3 6 2 2 2 1 1 1 2 2 2 5 2 2 2 1 1 1 1 2 1 2 2 4 2 2 1 1 1 1 1 1 1 2 1 1 1 2 1 2 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "139": {
-   "E": 1133,
-   "runs": "14 1 2 1 1 1 1 2 1 3 1 2 3 1 2 1 2 3 2 1 1 2 2 1 2 1 1 3 2 1 1 1 2 4 2 1 1 2 5 2 1 4 3 2 4 2 1 2 3 3 1 2 3 1 3 6 3 1 1 1 1 1 1 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "140": {
-   "E": 1178,
-   "runs": "8 7 7 1 2 1 2 1 1 2 1 4 1 2 1 4 1 4 2 3 1 1 2 2 3 3 2 2 2 2 1 2 1 2 2 4 1 2 2 1 1 3 1 1 3 3 1 1 3 4 3 3 1 1 1 1 1 2 1 1 1 1 1 2 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "141": {
-   "E": 1126,
-   "runs": "8 7 7 1 2 1 2 1 1 2 1 4 1 2 1 4 1 4 2 3 1 1 2 2 3 3 2 2 2 2 1 2 1 2 2 4 1 2 2 1 1 3 1 1 3 3 1 1 3 4 3 3 1 1 1 1 1 2 1 1 1 1 1 2 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "142": {
-   "E": 1235,
-   "runs": "2 2 3 2 2 3 1 2 1 1 1 2 1 4 1 4 1 1 1 8 1 2 4 1 1 1 2 4 2 1 5 1 1 1 2 5 1 1 1 3 2 1 1 2 5 1 1 2 3 1 1 1 1 1 1 5 1 1 3 1 1 3 5 3 1 2 2 2 1 2 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "144": {
-   "E": 1248,
-   "runs": "6 2 6 5 1 2 1 8 3 2 1 2 2 2 1 1 1 2 1 5 4 1 1 1 2 3 1 4 2 2 1 1 3 1 2 5 1 1 2 1 1 1 3 5 2 2 3 2 1 2 1 1 1 1 1 1 3 3 1 1 1 2 1 1 1 1 2 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "145": {
-   "E": 1208,
-   "runs": "2 2 1 2 2 1 1 2 1 2 4 1 1 5 5 2 1 2 1 1 7 1 1 2 2 3 2 1 3 1 1 1 1 1 1 1 1 3 2 1 10 1 3 2 1 2 2 4 1 1 1 1 1 4 3 2 1 1 1 2 1 1 1 4 1 1 2 3 4 2 3 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "146": {
-   "E": 1273,
-   "runs": "16 8 2 1 4 4 1 2 3 2 1 1 2 3 3 2 1 2 1 1 2 1 1 2 1 2 2 2 2 2 2 3 4 4 3 2 1 2 1 2 4 2 1 2 3 1 1 2 1 1 3 2 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "147": {
-   "E": 1265,
-   "runs": "5 4 7 6 1 5 1 4 1 5 1 3 2 2 2 1 1 1 2 4 2 1 1 2 2 2 2 2 1 3 2 2 2 2 4 2 1 1 2 5 2 2 2 1 3 1 1 1 3 1 1 3 1 1 1 3 1 1 1 1 2 1 1 1 1 1 2 1 1 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "148": {
-   "E": 1298,
-   "runs": "8 15 3 2 1 2 1 4 3 2 1 2 3 2 2 4 5 2 1 2 2 2 1 1 4 1 1 4 2 2 3 2 1 1 1 2 1 1 2 2 2 1 2 3 2 1 2 1 1 3 3 2 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "149": {
-   "E": 1218,
-   "runs": "8 15 3 2 1 2 1 4 3 2 1 2 3 2 2 4 5 2 1 2 2 2 1 1 4 1 1 4 2 2 3 2 1 1 1 2 1 1 2 2 2 1 2 3 2 1 2 1 1 3 3 2 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "150": {
-   "E": 1279,
-   "runs": "4 3 3 3 3 3 4 1 1 1 1 1 2 1 1 3 2 1 2 2 2 1 3 1 2 1 1 1 1 1 7 2 6 5 1 1 1 2 1 1 1 1 2 2 1 1 1 1 1 7 3 1 3 2 2 3 2 1 4 7 1 1 2 1 2 1 2 1 2 1 2 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "152": {
-   "E": 1388,
-   "runs": "4 3 3 3 3 3 4 1 1 1 1 1 2 1 1 3 2 1 2 2 2 1 3 1 2 1 1 1 1 1 7 2 6 5 1 1 1 2 1 1 1 1 2 2 1 1 1 1 1 7 3 1 3 2 2 3 2 1 4 7 1 1 2 1 2 1 2 1 2 1 2 1 2 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "153": {
-   "E": 1340,
-   "runs": "4 1 4 1 1 4 1 4 1 1 4 1 4 2 3 1 1 3 3 3 3 1 1 1 1 4 3 2 3 1 2 3 1 1 3 1 4 1 2 3 1 2 2 1 2 1 1 6 1 2 1 2 1 2 1 4 1 2 2 1 1 3 1 1 4 1 1 3 1 1 4 1 1 3 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "154": {
-   "E": 1429,
-   "runs": "7 2 3 4 1 5 4 2 3 1 1 1 5 3 1 1 1 1 2 3 2 1 1 1 2 2 1 4 1 1 1 1 2 1 2 2 2 2 2 3 6 1 1 3 2 5 2 1 2 6 1 2 1 1 1 5 1 2 2 1 1 2 1 1 1 3 1 1 2 1 2 2 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "155": {
-   "E": 1437,
-   "runs": "3 1 1 2 2 1 1 3 1 1 3 1 2 2 1 1 2 5 3 1 3 1 3 1 1 4 3 1 4 1 1 2 3 2 1 1 1 1 1 1 2 1 1 4 8 2 1 2 4 1 1 3 1 2 1 1 4 1 3 1 3 1 2 1 1 1 2 4 2 3 1 4 1 4 2 4 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "156": {
-   "E": 1438,
-   "runs": "7 1 1 2 1 4 1 2 2 1 2 1 8 2 1 1 2 1 2 1 1 1 3 6 2 1 3 2 1 2 2 1 2 2 5 1 3 1 1 1 2 2 3 2 3 2 1 3 2 1 1 1 1 2 1 5 3 4 2 1 1 1 1 1 1 3 3 2 3 1 1 3 4 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "157": {
-   "E": 1366,
-   "runs": "5 5 2 9 5 5 2 5 3 3 10 2 2 2 1 2 4 2 2 3 1 1 1 1 6 1 2 2 2 1 1 2 3 2 2 2 1 1 1 1 1 1 1 1 2 1 2 1 2 1 1 1 2 2 1 1 1 2 1 1 1 2 1 1 1 1 1 1 1 2 2 1 1 1 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "158": {
-   "E": 1467,
-   "runs": "6 5 2 9 5 5 2 5 3 3 10 2 2 2 1 2 4 2 2 3 1 1 1 1 6 1 2 2 2 1 1 2 3 2 2 2 1 1 1 1 1 1 1 1 2 1 2 1 2 1 1 1 2 2 1 1 1 2 1 1 1 2 1 1 1 1 1 1 1 2 2 1 1 1 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "159": {
-   "E": 1439,
-   "runs": "5 1 1 2 1 2 6 1 2 1 2 2 2 1 2 1 9 7 1 2 1 4 1 2 4 1 1 2 3 3 2 1 2 1 3 3 2 1 2 1 2 4 1 1 2 3 1 1 3 3 1 1 1 1 1 2 1 1 1 1 1 1 1 3 3 2 2 3 3 1 1 1 1 2 3 4 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "160": {
-   "E": 1504,
-   "runs": "6 1 1 2 1 2 6 1 2 1 2 2 2 1 2 1 9 7 1 2 1 4 1 2 4 1 1 2 3 3 2 1 2 1 3 3 2 1 2 1 2 4 1 1 2 3 1 1 3 3 1 1 1 1 1 2 1 1 1 1 1 1 1 3 3 2 2 3 3 1 1 1 1 2 3 4 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "161": {
-   "E": 1520,
-   "runs": "2 2 2 1 1 1 3 1 1 1 1 1 1 1 2 1 1 1 1 2 2 1 1 1 3 2 2 1 1 2 1 2 1 1 2 1 2 1 1 1 1 3 2 1 1 1 2 1 1 1 1 1 3 2 2 2 2 2 2 1 7 5 2 1 6 3 4 3 4 2 2 1 5 2 6 9 1 5 2 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "162": {
-   "E": 1585,
-   "runs": "4 3 2 3 2 1 2 3 3 3 2 1 1 1 1 3 1 1 4 1 1 2 1 1 1 1 3 3 1 3 1 1 1 1 1 1 3 4 1 1 1 1 3 2 2 1 6 1 1 2 1 8 1 3 1 2 1 6 4 1 1 4 1 6 2 1 2 1 2 1 2 3 2 1 2 2 1 2 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "163": {
-   "E": 1589,
-   "runs": "4 3 2 3 2 1 2 3 3 3 2 1 1 1 1 3 1 1 4 1 1 2 1 1 1 1 3 3 1 3 1 1 1 1 1 1 3 4 1 1 1 1 3 2 2 1 6 1 1 2 1 8 1 3 1 2 1 6 4 1 1 4 1 6 2 1 2 1 2 1 2 3 2 1 2 2 1 2 1 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "164": {
-   "E": 1594,
-   "runs": "2 4 3 2 3 2 1 2 3 3 3 2 1 1 1 1 3 1 1 4 1 1 2 1 1 1 1 3 3 1 3 1 1 1 1 1 1 3 4 1 1 1 1 3 2 2 1 6 1 1 2 1 8 1 3 1 2 1 6 4 1 1 4 1 6 2 1 2 1 2 1 2 3 2 1 2 2 1 2 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "165": {
-   "E": 1474,
-   "runs": "1 1 7 3 2 6 4 1 1 1 4 4 1 3 2 3 2 1 2 3 2 3 3 4 1 8 2 3 1 4 1 1 3 1 2 2 1 1 1 1 1 1 3 1 1 2 1 2 1 2 2 1 2 3 2 1 2 2 1 3 1 1 2 1 1 5 1 1 2 1 1 1 1 2 2 1 2 1 1 1 1 1 3",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "166": {
-   "E": 1591,
-   "runs": "1 1 7 3 2 6 4 1 1 1 4 4 1 3 2 3 2 1 2 3 2 3 3 4 1 8 2 3 1 4 1 1 3 1 2 2 1 1 1 1 1 1 3 1 1 2 1 2 1 2 2 1 2 3 2 1 2 2 1 3 1 1 2 1 1 5 1 1 2 1 1 1 1 2 2 1 2 1 1 1 1 1 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "167": {
-   "E": 1675,
-   "runs": "2 1 1 1 1 1 1 1 1 1 2 2 2 1 1 1 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 2 4 2 1 2 5 3 2 1 3 2 1 1 2 2 2 1 1 1 2 1 4 1 1 3 5 2 2 4 2 1 3 2 1 2 1 1 1 2 3 2 1 1 2 6 1 2 4 11 2 2 11 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "168": {
-   "E": 1724,
-   "runs": "3 1 1 3 1 1 1 1 1 1 1 1 1 1 4 2 2 7 1 1 4 2 2 1 2 4 2 1 2 3 1 2 3 3 2 3 4 5 2 1 3 2 1 1 1 2 1 1 2 1 2 2 1 2 1 2 3 1 2 3 2 1 1 2 3 2 2 1 1 4 1 1 1 1 1 2 2 2 1 1 12 1 4 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "169": {
-   "E": 1684,
-   "runs": "3 1 1 3 1 1 1 1 1 1 1 1 1 1 4 2 2 7 1 1 4 2 2 1 2 4 2 1 2 3 1 2 3 3 2 3 4 5 2 1 3 2 1 1 1 2 1 1 2 1 2 2 1 2 1 2 3 1 2 3 2 1 1 2 3 2 2 1 1 4 1 1 1 1 1 2 2 2 1 1 12 1 4 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "170": {
-   "E": 1773,
-   "runs": "4 1 1 3 1 1 1 1 1 1 1 1 1 1 4 2 2 7 1 1 4 2 2 1 2 4 2 1 2 3 1 2 3 3 2 3 4 5 2 1 3 2 1 1 1 2 1 1 2 1 2 2 1 2 1 2 3 1 2 3 2 1 1 2 3 2 2 1 1 4 1 1 1 1 1 2 2 2 1 1 12 1 4 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "171": {
-   "E": 1829,
-   "runs": "3 5 8 2 1 2 8 2 1 2 2 4 2 1 2 2 3 2 7 1 6 5 2 3 1 1 1 1 3 1 1 4 1 6 1 2 2 1 1 1 2 1 1 1 1 3 1 1 1 1 1 2 2 1 2 2 3 2 1 1 2 2 3 2 1 1 1 1 1 1 2 3 2 1 1 1 1 1 1 2 1 1 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "172": {
-   "E": 1902,
-   "runs": "5 3 2 4 3 2 1 1 2 2 3 1 1 1 1 1 1 1 1 3 1 1 1 1 1 2 1 1 4 1 4 6 2 1 2 1 3 5 1 2 3 2 2 2 2 1 2 3 1 1 1 2 1 3 3 2 1 1 1 1 2 1 1 3 1 1 4 7 1 10 1 2 2 4 2 1 2 1 1 2 2 1 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "173": {
-   "E": 1814,
-   "runs": "4 1 8 2 7 5 1 2 1 1 1 1 5 4 7 2 1 1 1 3 2 1 1 2 2 1 1 1 2 2 2 3 2 3 1 2 2 3 1 2 2 1 2 2 2 5 2 4 2 1 5 2 1 1 1 1 1 2 1 1 2 1 1 1 6 3 1 1 1 2 1 1 1 1 1 2 2 1 1 1 1 1 1 3 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "174": {
-   "E": 1907,
-   "runs": "5 1 8 2 7 5 1 2 1 1 1 1 5 4 7 2 1 1 1 3 2 1 1 2 2 1 1 1 2 2 2 3 2 3 1 2 2 3 1 2 2 1 2 2 2 5 2 4 2 1 5 2 1 1 1 1 1 2 1 1 2 1 1 1 6 3 1 1 1 2 1 1 1 1 1 2 2 1 1 1 1 1 1 3 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "175": {
-   "E": 1903,
-   "runs": "2 1 1 3 1 2 1 2 4 1 1 3 1 2 1 2 3 2 1 1 3 1 2 1 2 1 1 2 5 5 1 4 3 1 2 5 1 8 2 3 1 2 2 1 1 1 1 1 1 3 1 1 1 2 3 1 2 1 1 3 1 1 1 2 1 1 1 2 4 3 3 1 4 2 1 2 3 3 1 4 1 1 2 3 3 1 4 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "176": {
-   "E": 1976,
-   "runs": "5 5 5 5 2 2 1 2 2 1 2 2 5 3 3 3 1 1 1 5 1 2 2 1 6 3 1 5 3 1 3 1 2 2 3 1 3 1 2 1 1 1 3 1 2 1 1 1 1 3 2 3 1 1 1 5 1 2 1 2 1 2 1 1 1 2 2 3 2 3 2 2 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "177": {
-   "E": 1960,
-   "runs": "2 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1 2 2 3 2 3 2 2 1 1 1 2 1 2 1 2 1 5 1 1 1 3 2 3 1 1 1 1 2 1 3 1 1 1 2 1 3 1 3 2 2 1 3 1 3 5 1 3 6 1 2 2 1 5 1 1 1 3 3 3 5 2 2 1 2 2 1 2 2 5 5 5 5 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "178": {
-   "E": 2009,
-   "runs": "2 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1 2 2 3 2 3 2 2 1 1 1 2 1 2 1 2 1 5 1 1 1 3 2 3 1 1 1 1 2 1 3 1 1 1 2 1 3 1 3 2 2 1 3 1 3 5 1 3 6 1 2 2 1 5 1 1 1 3 3 3 5 2 2 1 2 2 1 2 2 5 5 5 5 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "179": {
-   "E": 2033,
-   "runs": "4 5 6 5 5 2 5 2 5 3 3 1 8 3 1 3 1 1 3 1 4 3 1 1 1 3 3 2 2 3 1 2 2 2 1 2 1 5 1 2 1 1 3 1 4 1 3 1 2 1 1 1 1 1 1 3 1 2 1 2 1 1 1 2 2 1 1 1 2 2 1 1 1 2 1 1 1 2 1 1 1 1 2 1 1 1 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "180": {
-   "E": 2050,
-   "runs": "4 2 3 2 3 7 14 4 2 1 5 2 3 2 6 3 3 4 1 1 2 6 1 1 1 2 2 2 2 2 2 2 5 1 1 1 1 2 4 1 1 2 1 2 1 2 1 1 1 1 2 2 1 2 2 1 1 1 3 2 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 1 2 2 1 2 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "181": {
-   "E": 2034,
-   "runs": "4 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "182": {
-   "E": 2079,
-   "runs": "5 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "183": {
-   "E": 2123,
-   "runs": "5 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "184": {
-   "E": 2196,
-   "runs": "4 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "185": {
-   "E": 2220,
-   "runs": "2 2 2 1 2 1 2 16 1 2 1 1 2 1 2 1 2 5 1 2 4 6 5 2 1 2 1 3 2 2 1 1 4 1 2 2 1 4 1 1 3 2 3 1 1 4 2 2 1 3 3 2 1 1 1 2 1 1 1 1 2 1 1 2 3 1 1 1 2 3 3 4 3 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 3 3 2 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "186": {
-   "E": 2293,
-   "runs": "8 2 7 2 2 7 3 1 4 2 1 8 1 2 3 4 4 3 1 1 2 1 1 2 1 3 2 5 1 4 2 2 2 2 2 2 1 1 3 1 1 1 2 2 1 3 4 4 1 2 1 1 2 1 1 2 1 2 3 1 1 1 1 1 1 3 2 1 1 3 1 2 1 1 1 1 1 2 2 2 1 1 1 1 1 2 2 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "187": {
-   "E": 2317,
-   "runs": "2 4 1 1 1 1 1 1 2 1 1 1 2 3 3 2 2 4 1 1 1 1 4 1 1 1 2 1 2 1 3 3 1 3 1 1 1 1 3 1 1 1 2 1 3 2 4 4 3 2 1 2 3 2 1 2 1 1 2 1 1 2 2 1 3 5 1 6 1 3 1 2 1 3 3 5 1 1 6 1 1 2 2 2 1 2 1 2 5 8 1 1 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "189": {
-   "E": 2350,
-   "runs": "2 2 1 1 1 1 1 2 1 2 2 1 2 1 3 1 2 1 3 2 1 2 1 1 2 1 1 2 5 1 1 1 1 4 3 2 1 1 1 1 5 2 5 1 3 3 1 1 3 2 1 3 1 3 2 1 4 1 2 1 3 1 1 1 2 2 1 1 1 6 2 1 2 1 1 6 1 1 1 2 4 4 3 2 1 3 3 1 3 3 2 3 7 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "191": {
-   "E": 2351,
-   "runs": "3 3 3 4 3 2 3 1 3 2 3 4 1 1 1 2 1 1 1 1 2 1 1 1 1 2 3 2 2 1 3 4 1 9 4 1 7 1 1 1 3 1 3 1 5 1 1 1 1 1 3 1 1 2 1 1 1 1 1 1 1 3 1 1 2 1 3 2 2 1 2 6 6 5 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 2 1 2 1 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "192": {
-   "E": 2364,
-   "runs": "3 3 3 4 3 2 3 1 3 2 3 4 1 1 1 2 1 1 1 1 2 1 1 1 1 2 3 2 2 1 3 4 1 9 4 1 7 1 1 1 3 1 3 1 5 1 1 1 1 1 3 1 1 2 1 1 1 1 1 1 1 3 1 1 2 1 3 2 2 1 2 6 6 5 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 2 1 2 1 2 1 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "193": {
-   "E": 2376,
-   "runs": "2 1 2 1 2 1 2 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 5 6 6 2 1 2 2 3 1 2 1 1 3 1 1 1 1 1 1 1 2 1 1 3 1 1 1 1 1 5 1 3 1 3 1 1 1 7 1 4 9 1 4 3 1 2 2 3 2 1 1 1 1 2 1 1 1 1 2 1 1 1 4 3 2 3 1 3 2 3 4 3 3 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "194": {
-   "E": 2449,
-   "runs": "2 1 2 1 2 1 2 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 5 6 6 2 1 2 2 3 1 2 1 1 3 1 1 1 1 1 1 1 2 1 1 3 1 1 1 1 1 5 1 3 1 3 1 1 1 7 1 4 9 1 4 3 1 2 2 3 2 1 1 1 1 2 1 1 1 1 2 1 1 1 4 3 2 3 1 3 2 3 4 3 3 3 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "195": {
-   "E": 2505,
-   "runs": "2 1 4 1 1 2 1 1 1 2 2 4 2 3 2 2 1 1 2 2 4 1 2 1 1 11 1 2 4 1 1 1 1 2 1 1 1 2 2 2 3 1 2 1 6 3 1 1 4 1 2 1 1 1 1 3 3 1 2 2 2 5 6 1 1 2 3 1 1 1 1 1 1 1 1 1 4 3 1 1 2 2 4 2 2 1 2 2 1 1 2 2 5 4 1 1 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "197": {
-   "E": 2594,
-   "runs": "8 8 5 2 6 5 2 4 4 4 11 1 4 1 4 2 2 2 1 1 2 2 1 1 3 2 2 2 2 1 4 1 1 3 2 2 2 2 1 4 2 4 2 2 2 1 1 3 1 1 3 1 1 1 1 1 1 1 1 1 2 1 1 2 1 1 2 1 1 2 2 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "198": {
-   "E": 2615,
-   "runs": "8 8 5 2 6 5 2 4 4 4 11 1 4 1 4 2 2 2 1 1 2 2 1 1 3 2 2 2 2 1 4 1 1 3 2 2 2 2 1 4 2 4 2 2 2 1 1 3 1 1 3 1 1 1 1 1 1 1 1 1 2 1 1 2 1 1 2 1 1 2 2 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "199": {
-   "E": 2611,
-   "runs": "3 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "200": {
-   "E": 2676,
-   "runs": "3 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "201": {
-   "E": 2684,
-   "runs": "3 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "202": {
-   "E": 2765,
-   "runs": "4 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2 1 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "203": {
-   "E": 2725,
-   "runs": "2 2 5 2 2 5 2 2 2 4 3 2 3 5 4 4 1 1 1 1 5 3 2 1 2 1 1 1 7 1 1 3 1 6 1 2 1 1 1 1 1 1 1 3 2 1 9 3 1 1 1 1 3 1 4 1 1 1 1 1 5 3 2 1 2 1 1 1 6 1 1 2 1 1 2 1 1 1 2 1 2 2 1 2 1 1 2 2 2 2 1 1 1 2 2 2 1 1 1 2 2 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "219": {
-   "E": 3325,
-   "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 2",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "220": {
-   "E": 3450,
-   "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 3",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "221": {
-   "E": 3382,
-   "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 3 1",
-   "source": "best known, Knauer's merit factor table"
-  },
-  "222": {
-   "E": 3499,
-   "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 3 2",
-   "source": "best known, Knauer's merit factor table"
-  }
+ "4": {
+  "E": 2,
+  "runs": "3 1",
+  "source": "optimum, published exhaustive searches"
  },
- "skew": {
-  "5": {
-   "E": 2,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "7": {
-   "E": 3,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "9": {
-   "E": 12,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "11": {
-   "E": 5,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "13": {
-   "E": 6,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "15": {
-   "E": 15,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "17": {
-   "E": 32,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "19": {
-   "E": 33,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "21": {
-   "E": 26,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "23": {
-   "E": 51,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "25": {
-   "E": 52,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "27": {
-   "E": 37,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "29": {
-   "E": 62,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "31": {
-   "E": 79,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "33": {
-   "E": 88,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "35": {
-   "E": 89,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "37": {
-   "E": 106,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "39": {
-   "E": 99,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "41": {
-   "E": 108,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "43": {
-   "E": 109,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "45": {
-   "E": 118,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "47": {
-   "E": 135,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "49": {
-   "E": 136,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "51": {
-   "E": 153,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "53": {
-   "E": 170,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "55": {
-   "E": 171,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "57": {
-   "E": 188,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "59": {
-   "E": 205,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "61": {
-   "E": 230,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "63": {
-   "E": 271,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "65": {
-   "E": 272,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "67": {
-   "E": 241,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "69": {
-   "E": 282,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "71": {
-   "E": 275,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "73": {
-   "E": 348,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "75": {
-   "E": 341,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "77": {
-   "E": 358,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "79": {
-   "E": 407,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "81": {
-   "E": 400,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "83": {
-   "E": 377,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "85": {
-   "E": 442,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "87": {
-   "E": 451,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "89": {
-   "E": 484,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "91": {
-   "E": 477,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "93": {
-   "E": 502,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "95": {
-   "E": 479,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "97": {
-   "E": 536,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "99": {
-   "E": 577,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "101": {
-   "E": 578,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "103": {
-   "E": 555,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "105": {
-   "E": 620,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "107": {
-   "E": 677,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "109": {
-   "E": 662,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "111": {
-   "E": 687,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "113": {
-   "E": 752,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "115": {
-   "E": 745,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "117": {
-   "E": 786,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "119": {
-   "E": 835,
-   "source": "optimum, Packebusch and Mertens (2016)"
-  },
-  "121": {
-   "E": 844,
-   "source": "optimum, proved by this search (paper)",
-   "runs": "9 1 1 9 1 1 3 4 2 1 1 3 2 1 2 3 1 1 2 1 2 1 2 2 3 2 2 1 2 2 3 3 4 1 2 3 2 1 4 2 1 1 2 1 4 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1 1"
-  },
-  "123": {
-   "E": 893,
-   "source": "best known, Knauer's merit factor table",
-   "runs": "2 2 1 2 2 1 1 3 1 1 3 1 1 2 5 3 3 1 1 2 3 1 6 2 1 1 1 1 1 2 1 1 1 1 6 7 2 1 1 1 1 3 1 2 4 1 2 1 2 1 1 1 2 4 1 4 1 4 2 3 2 1"
-  },
-  "125": {
-   "E": 846,
-   "source": "optimum, proved by this search (paper)",
-   "runs": "3 3 4 4 1 1 1 1 1 4 2 3 1 1 1 1 8 2 3 3 1 4 1 1 3 2 2 2 2 2 1 4 1 1 3 1 2 1 2 2 1 1 1 1 1 1 6 1 2 2 1 1 7 1 1 2 1 1 2 1 2 1 1"
-  },
-  "127": {
-   "E": 887,
-   "source": "best known, Knauer's merit factor table",
-   "runs": "5 3 2 3 1 3 2 6 3 2 8 4 1 3 3 4 2 1 1 5 1 3 1 1 1 4 2 1 1 2 1 2 1 3 1 1 2 1 1 1 1 1 1 2 2 1 2 1 1 1 1 2 2 1 3 1 2 2 1 2 1 1 1 1"
-  }
+ "6": {
+  "E": 7,
+  "runs": "4 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "7": {
+  "E": 3,
+  "runs": "3 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "8": {
+  "E": 8,
+  "runs": "4 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "9": {
+  "E": 12,
+  "runs": "4 2 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "10": {
+  "E": 13,
+  "runs": "5 2 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "11": {
+  "E": 5,
+  "runs": "3 3 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "12": {
+  "E": 10,
+  "runs": "5 2 2 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "13": {
+  "E": 6,
+  "runs": "5 2 2 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "14": {
+  "E": 19,
+  "runs": "6 2 2 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "15": {
+  "E": 15,
+  "runs": "5 2 2 2 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "16": {
+  "E": 24,
+  "runs": "6 3 2 2 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "17": {
+  "E": 32,
+  "runs": "4 2 2 1 2 1 1 1 1 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "18": {
+  "E": 25,
+  "runs": "5 1 1 2 1 1 3 2 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "19": {
+  "E": 29,
+  "runs": "4 1 1 1 1 4 2 2 1 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "20": {
+  "E": 26,
+  "runs": "5 1 1 3 1 1 2 3 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "21": {
+  "E": 26,
+  "runs": "2 7 2 2 1 1 1 1 1 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "22": {
+  "E": 39,
+  "runs": "6 3 2 1 1 1 1 1 2 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "23": {
+  "E": 47,
+  "runs": "8 3 2 1 1 1 1 2 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "24": {
+  "E": 36,
+  "runs": "2 2 3 6 1 1 1 1 1 2 1 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "25": {
+  "E": 36,
+  "runs": "3 3 7 1 1 1 1 2 1 2 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "26": {
+  "E": 45,
+  "runs": "6 3 2 3 1 1 1 1 1 2 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "27": {
+  "E": 37,
+  "runs": "3 4 3 1 3 1 3 1 2 1 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "28": {
+  "E": 50,
+  "runs": "3 4 3 1 3 1 3 1 2 1 1 2 1 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "29": {
+  "E": 62,
+  "runs": "3 2 3 7 1 1 1 1 1 2 1 2 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "30": {
+  "E": 59,
+  "runs": "5 5 1 2 1 2 1 1 1 1 1 3 2 3 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "31": {
+  "E": 67,
+  "runs": "7 3 3 2 2 1 2 2 1 1 1 1 2 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "32": {
+  "E": 64,
+  "runs": "7 1 1 1 2 1 1 1 1 3 3 2 2 1 2 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "33": {
+  "E": 64,
+  "runs": "7 4 2 1 1 2 1 1 1 1 1 1 1 2 2 2 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "34": {
+  "E": 65,
+  "runs": "8 4 2 1 1 2 1 1 1 1 1 1 1 2 2 2 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "35": {
+  "E": 73,
+  "runs": "7 1 2 2 1 2 2 1 1 1 1 2 1 1 1 1 3 3 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "36": {
+  "E": 82,
+  "runs": "3 6 3 2 3 1 1 1 3 1 2 1 2 1 1 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "37": {
+  "E": 86,
+  "runs": "8 4 4 2 1 1 2 1 1 1 1 1 1 2 2 2 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "38": {
+  "E": 87,
+  "runs": "8 4 4 2 1 1 2 1 1 1 1 1 1 1 2 2 2 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "39": {
+  "E": 99,
+  "runs": "8 2 1 2 1 1 2 1 2 3 4 3 2 1 1 1 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "40": {
+  "E": 108,
+  "runs": "2 1 3 1 3 1 3 4 1 3 4 3 1 1 2 1 1 2 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "41": {
+  "E": 108,
+  "runs": "3 4 3 1 1 1 1 1 1 2 2 2 2 8 1 2 1 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "42": {
+  "E": 101,
+  "runs": "2 1 1 2 1 1 2 1 1 3 4 3 1 4 3 1 3 1 3 1 3",
+  "source": "optimum, published exhaustive searches"
+ },
+ "43": {
+  "E": 109,
+  "runs": "3 1 2 2 1 1 2 1 2 7 1 1 1 1 1 2 3 4 2 3 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "44": {
+  "E": 122,
+  "runs": "2 5 5 2 2 5 1 4 1 3 1 2 1 1 1 2 2 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "45": {
+  "E": 118,
+  "runs": "8 2 1 2 1 1 2 1 2 3 1 2 3 4 3 2 1 1 1 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "46": {
+  "E": 131,
+  "runs": "8 2 3 4 3 1 2 3 1 2 1 1 2 1 2 2 1 1 1 1 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "47": {
+  "E": 135,
+  "runs": "9 2 3 4 3 1 2 3 1 2 1 1 2 1 2 2 1 1 1 1 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "48": {
+  "E": 140,
+  "runs": "2 4 4 2 2 3 2 1 2 1 1 3 2 1 2 1 1 1 1 1 1 8 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "49": {
+  "E": 136,
+  "runs": "3 3 3 7 3 1 3 2 2 1 3 1 2 1 1 1 1 1 2 1 2 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "50": {
+  "E": 153,
+  "runs": "2 4 1 1 4 1 1 4 2 2 1 1 4 2 2 1 1 3 1 3 1 5 1 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "51": {
+  "E": 153,
+  "runs": "2 3 4 3 2 1 1 1 1 4 1 3 1 3 1 1 6 2 1 2 1 1 2 1 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "52": {
+  "E": 166,
+  "runs": "2 3 3 3 2 1 3 2 2 1 3 1 1 1 1 1 2 1 2 1 2 1 6 1 1 5",
+  "source": "optimum, published exhaustive searches"
+ },
+ "53": {
+  "E": 170,
+  "runs": "2 2 11 4 4 2 2 2 2 1 1 2 1 1 2 1 1 1 1 1 1 1 1 1 2 2 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "54": {
+  "E": 175,
+  "runs": "2 9 2 2 2 4 3 3 1 1 3 1 1 1 2 2 2 1 1 1 1 2 1 1 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "55": {
+  "E": 171,
+  "runs": "9 2 1 2 1 2 3 2 1 2 1 1 4 3 2 1 2 3 3 2 1 1 1 1 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "56": {
+  "E": 192,
+  "runs": "7 6 1 2 2 3 1 1 2 3 2 4 1 1 1 1 1 3 2 1 1 2 1 2 2 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "57": {
+  "E": 188,
+  "runs": "3 3 2 3 2 6 3 1 1 1 1 1 2 7 1 2 1 1 1 1 2 2 1 2 2 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "58": {
+  "E": 197,
+  "runs": "6 1 3 2 1 2 3 1 2 1 1 1 1 1 1 3 1 1 2 3 4 1 2 2 1 1 2 1 2 4 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "59": {
+  "E": 205,
+  "runs": "7 7 2 4 1 2 2 4 2 1 1 2 2 3 1 1 2 2 1 1 1 1 1 2 1 1 1 1 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "60": {
+  "E": 218,
+  "runs": "2 2 2 1 1 2 2 2 3 1 1 2 4 2 1 1 3 1 1 1 1 1 4 1 2 1 1 1 6 7",
+  "source": "optimum, published exhaustive searches"
+ },
+ "61": {
+  "E": 226,
+  "runs": "3 1 4 1 6 2 3 3 1 2 1 1 1 1 1 1 3 1 1 1 2 1 2 5 6 2 1 2 1 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "62": {
+  "E": 235,
+  "runs": "2 2 1 2 2 2 1 1 5 1 2 1 1 4 5 1 1 1 7 1 1 1 1 1 2 3 2 3 2 3",
+  "source": "optimum, published exhaustive searches"
+ },
+ "63": {
+  "E": 207,
+  "runs": "2 2 1 2 2 2 1 1 5 1 2 1 1 4 5 1 1 1 7 1 1 1 1 1 2 3 2 3 2 3 1",
+  "source": "optimum, published exhaustive searches"
+ },
+ "64": {
+  "E": 208,
+  "runs": "2 1 2 2 1 2 2 1 2 7 1 1 1 1 1 5 1 1 1 2 1 1 4 3 1 1 1 4 2 2 3 2 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "65": {
+  "E": 240,
+  "runs": "3 2 3 2 2 4 1 1 1 3 4 1 1 2 1 1 1 5 1 1 1 1 1 7 2 1 2 2 1 2 2 1 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "66": {
+  "E": 257,
+  "runs": "2 4 5 4 2 2 2 1 1 1 1 1 1 1 1 1 2 2 2 11 2 2 2 1 1 2 1 1 1 2 1 1 2",
+  "source": "optimum, published exhaustive searches"
+ },
+ "67": {
+  "E": 241,
+  "runs": "11 4 1 2 3 2 3 4 4 1 1 2 1 1 2 1 2 2 1 2 3 1 1 2 1 1 1 1 1 1 1 1 1 1",
+  "source": "optimum, proved by this search (paper)"
+ },
+ "68": {
+  "E": 250,
+  "runs": "10 1 1 4 1 1 2 1 1 1 1 1 2 2 1 2 3 2 1 2 2 1 1 1 3 1 1 3 4 2 2 3 3 1",
+  "source": "optimum, proved by this search (paper)"
+ },
+ "69": {
+  "E": 274,
+  "runs": "11 1 1 4 1 1 2 1 1 1 1 1 2 2 1 2 3 2 1 2 2 1 1 1 3 1 1 3 4 2 2 3 3 1",
+  "source": "optimum, proved by this search (paper)"
+ },
+ "70": {
+  "E": 295,
+  "runs": "2 4 1 2 4 4 1 2 4 1 7 2 2 2 2 1 1 1 1 1 3 1 1 2 3 1 1 2 1 1 2 3 1 1 2",
+  "source": "optimum, proved by this search (paper)"
+ },
+ "71": {
+  "E": 275,
+  "runs": "2 4 1 2 4 4 1 2 4 1 7 2 2 2 2 1 1 1 1 1 3 1 1 2 3 1 1 2 1 1 2 3 1 1 2 1",
+  "source": "optimum, proved by this search (paper)"
+ },
+ "72": {
+  "E": 300,
+  "runs": "2 2 2 4 2 2 2 2 1 2 4 1 2 2 1 1 5 1 1 7 1 4 4 4 1 1 1 4 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "73": {
+  "E": 308,
+  "runs": "4 7 3 2 2 3 1 7 1 4 1 1 2 1 2 1 1 1 3 1 1 2 2 1 1 3 2 1 1 3 2 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "74": {
+  "E": 341,
+  "runs": "3 2 4 2 2 1 2 5 1 5 1 2 2 1 1 1 1 2 2 4 1 2 1 1 1 1 2 1 3 5 1 1 4 1 1 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "75": {
+  "E": 329,
+  "runs": "7 1 1 1 5 1 1 1 1 4 4 3 3 2 1 1 1 1 4 3 1 3 2 2 2 1 3 2 1 2 1 2 1 2 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "76": {
+  "E": 334,
+  "runs": "7 1 1 1 5 1 1 1 1 4 4 3 3 2 1 1 1 1 4 3 1 3 2 2 2 1 3 2 1 2 1 2 1 2 2 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "77": {
+  "E": 358,
+  "runs": "5 1 2 1 7 4 1 1 2 1 2 2 1 1 2 2 2 1 3 2 2 4 2 3 4 1 1 2 1 1 1 1 1 3 3 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "78": {
+  "E": 347,
+  "runs": "5 3 3 3 1 3 3 3 1 1 9 2 1 2 2 1 2 1 2 1 1 1 2 1 2 3 1 2 1 1 1 1 3 2 1 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "79": {
+  "E": 339,
+  "runs": "7 2 2 1 2 2 1 2 1 2 1 3 3 1 2 6 1 1 1 1 2 1 1 2 1 1 1 2 2 3 2 1 1 1 1 1 1 1 1 4 3 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "80": {
+  "E": 352,
+  "runs": "11 1 1 6 4 1 1 3 1 2 2 1 1 1 1 3 2 1 1 3 3 3 2 2 2 2 1 1 2 1 1 1 1 2 2 1 1 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "81": {
+  "E": 372,
+  "runs": "2 4 1 1 1 1 3 3 3 7 1 1 1 1 1 1 2 1 1 5 1 4 2 1 1 2 1 1 3 1 5 2 1 2 2 2 2 3 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "82": {
+  "E": 377,
+  "runs": "8 6 1 3 4 3 4 1 3 1 3 1 2 1 3 2 1 1 1 1 3 3 1 1 1 1 2 3 1 2 2 1 1 2 1 2 1 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "83": {
+  "E": 377,
+  "runs": "3 2 3 6 3 3 2 3 1 1 7 2 6 1 1 1 1 2 2 1 1 1 1 1 4 1 2 2 1 2 1 2 1 1 1 1 2 1 2 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "84": {
+  "E": 430,
+  "runs": "2 2 1 2 2 1 2 2 1 7 5 2 6 3 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 4 1 2 1 1 1 2 1 2 1 4 2 3 2 3",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "85": {
+  "E": 414,
+  "runs": "2 1 3 1 3 2 3 3 1 3 1 6 1 3 4 4 3 1 1 6 3 1 2 1 2 5 1 1 2 1 2 1 1 1 1 2 1 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "86": {
+  "E": 439,
+  "runs": "3 1 2 1 3 3 1 2 1 3 6 1 6 1 1 2 3 1 2 2 1 1 2 2 1 4 1 1 1 1 2 4 1 3 4 2 1 1 1 3 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "87": {
+  "E": 431,
+  "runs": "9 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 4 7 4 3 2 1 1 2 3 1 2 1 2 2 1 2 1 1 2 1 1 2 2 2 3 2 2 2 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "88": {
+  "E": 448,
+  "runs": "9 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 4 7 4 3 2 1 1 2 3 1 2 1 2 2 1 2 1 1 2 1 1 2 2 2 3 2 2 2 2 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "89": {
+  "E": 432,
+  "runs": "10 2 1 2 1 2 1 2 4 2 1 2 1 3 2 1 2 5 2 2 3 4 1 1 2 1 1 1 1 2 1 1 3 3 2 1 1 1 1 3 1 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "90": {
+  "E": 453,
+  "runs": "10 2 1 2 1 2 1 2 4 2 1 2 1 3 2 1 2 5 2 2 3 4 1 1 2 1 1 1 1 2 1 1 3 3 2 1 1 1 1 3 1 1 1 1 1 3",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "91": {
+  "E": 477,
+  "runs": "2 1 2 1 4 1 6 1 1 2 2 1 1 2 1 1 1 1 1 2 1 1 3 2 1 2 2 2 3 2 1 4 7 4 2 4 1 1 1 1 3 1 1 3 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "92": {
+  "E": 498,
+  "runs": "12 6 5 1 1 3 2 2 2 2 2 3 1 1 1 1 1 1 1 2 1 1 2 1 1 1 1 2 2 1 1 2 2 1 2 1 1 2 3 3 3 3 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "93": {
+  "E": 486,
+  "runs": "13 6 5 1 1 3 2 2 2 2 2 3 1 1 1 1 1 1 1 2 1 1 2 1 1 1 1 2 2 1 1 2 2 1 2 1 1 2 3 3 3 3 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "94": {
+  "E": 499,
+  "runs": "13 6 5 1 1 3 2 2 2 2 2 3 1 1 1 1 1 1 1 2 1 1 2 1 1 1 1 2 2 1 1 2 2 1 2 1 1 2 3 3 3 3 2 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "95": {
+  "E": 479,
+  "runs": "3 2 2 3 2 2 3 5 8 1 1 5 1 1 1 3 5 1 1 1 2 1 5 1 1 1 4 1 1 1 1 1 1 2 1 1 1 2 1 2 2 2 1 2 2 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "96": {
+  "E": 520,
+  "runs": "3 15 1 1 4 6 4 3 3 3 2 1 1 1 2 1 1 2 1 1 1 1 1 1 1 1 1 1 2 2 1 2 1 1 2 2 2 1 1 2 2 2 2 2 2 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "97": {
+  "E": 536,
+  "runs": "5 1 1 1 4 1 5 3 2 1 1 3 2 2 2 1 1 3 2 1 4 3 1 2 1 1 3 2 1 4 2 2 2 1 4 2 1 2 1 1 1 3 1 1 5 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "98": {
+  "E": 545,
+  "runs": "4 15 1 1 4 6 4 3 3 3 2 1 1 1 2 1 1 2 1 1 1 1 1 1 1 1 1 1 2 2 1 2 1 1 2 2 2 1 1 2 2 2 2 2 2 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "99": {
+  "E": 577,
+  "runs": "5 2 5 5 2 1 2 2 1 2 10 3 1 1 2 2 4 1 1 2 2 4 1 2 1 1 1 1 1 1 1 1 2 3 2 3 2 1 1 1 2 1 1 1 2 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "100": {
+  "E": 578,
+  "runs": "6 2 5 5 2 1 2 2 1 2 10 3 1 1 2 2 4 1 1 2 2 4 1 2 1 1 1 1 1 1 1 1 2 3 2 3 2 1 1 1 2 1 1 1 2 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "101": {
+  "E": 578,
+  "runs": "6 2 5 5 2 1 2 2 1 2 10 3 1 1 2 2 4 1 1 2 2 4 1 2 1 1 1 1 1 1 1 1 2 3 2 3 2 1 1 1 2 1 1 1 2 2 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "102": {
+  "E": 567,
+  "runs": "3 5 6 4 2 4 3 3 1 1 1 2 1 2 2 1 1 1 1 1 3 1 1 1 2 2 2 2 3 2 2 1 1 2 1 9 1 2 1 1 1 1 2 1 1 1 1 2 1 3 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "103": {
+  "E": 555,
+  "runs": "2 4 5 2 6 8 1 2 2 2 2 1 3 1 1 1 2 2 5 1 1 1 2 2 5 1 3 2 2 2 3 1 1 1 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "104": {
+  "E": 612,
+  "runs": "3 4 5 2 6 8 1 2 2 2 2 1 3 1 1 1 2 2 5 1 1 1 2 2 5 1 3 2 2 2 3 1 1 1 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "105": {
+  "E": 620,
+  "runs": "10 1 2 1 1 1 2 1 1 2 1 4 1 1 2 1 3 1 1 2 1 3 2 2 2 1 2 2 3 2 2 2 1 3 4 1 3 4 1 1 3 4 5 3 1 1 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "106": {
+  "E": 701,
+  "runs": "5 1 2 2 6 5 5 1 2 2 2 4 5 1 5 1 1 2 2 4 1 1 1 3 1 1 1 2 1 1 2 2 2 3 1 1 1 2 1 1 1 2 1 1 1 1 2 2 3 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "107": {
+  "E": 677,
+  "runs": "2 2 7 3 1 1 8 3 1 1 1 1 2 2 4 1 1 3 3 4 2 2 2 1 1 2 1 2 1 4 1 1 2 2 6 1 2 1 1 1 1 1 1 4 1 2 1 1 1 1 1 2 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "108": {
+  "E": 702,
+  "runs": "3 3 4 1 1 1 1 1 1 2 4 3 1 1 4 1 1 1 1 1 3 3 2 2 2 2 5 1 1 1 2 2 2 2 2 1 2 1 7 1 1 4 1 2 1 1 2 8 1 1 2 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "109": {
+  "E": 662,
+  "runs": "3 3 4 1 1 1 1 1 1 2 4 3 1 1 4 1 1 1 1 1 3 3 2 2 2 2 5 1 1 1 2 2 2 2 2 1 2 1 7 1 1 4 1 2 1 1 2 8 1 1 2 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "110": {
+  "E": 723,
+  "runs": "2 7 7 1 2 4 1 2 2 4 1 1 3 3 1 1 1 1 3 3 3 2 2 2 1 2 1 2 1 6 1 2 1 4 1 1 2 2 3 1 1 2 3 1 1 1 1 1 2 1 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "111": {
+  "E": 687,
+  "runs": "2 1 1 1 1 3 2 3 3 3 1 3 2 1 1 1 1 1 3 5 1 1 4 2 1 1 3 3 2 1 2 1 4 2 1 1 4 1 1 1 2 1 7 2 1 3 1 2 1 2 1 2 2 1 6 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "112": {
+  "E": 788,
+  "runs": "3 4 3 1 3 4 4 3 1 3 2 1 1 1 1 1 1 1 1 1 1 3 3 4 1 2 2 2 3 1 1 2 1 2 1 12 2 1 3 1 2 1 1 2 1 1 2 1 3 1 2 1 1 2 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "113": {
+  "E": 752,
+  "runs": "4 5 5 5 1 2 2 1 4 2 1 2 1 2 1 2 12 1 2 2 2 3 1 1 1 1 1 1 1 1 1 1 2 3 3 3 2 1 1 3 2 3 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "114": {
+  "E": 817,
+  "runs": "4 5 1 1 3 1 2 2 1 2 5 1 2 2 1 1 1 1 2 2 6 1 1 1 2 4 2 1 1 2 5 1 1 1 1 2 2 6 2 3 1 1 1 2 3 2 3 1 4 1 1 1 2 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "115": {
+  "E": 745,
+  "runs": "5 5 1 1 1 3 5 1 4 5 3 1 1 1 2 2 1 1 3 1 2 1 2 2 2 2 2 2 2 3 3 1 4 2 5 1 2 1 1 1 2 1 1 3 1 1 1 2 1 5 1 1 1 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "116": {
+  "E": 814,
+  "runs": "5 5 1 1 1 3 5 1 4 5 3 1 1 1 2 2 1 1 3 1 2 1 2 2 2 2 2 2 2 3 3 1 4 2 5 1 2 1 1 1 2 1 1 3 1 1 1 2 1 5 1 1 1 2 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "117": {
+  "E": 786,
+  "runs": "3 7 1 1 7 3 1 2 1 1 1 2 2 1 1 1 1 1 3 3 2 2 2 4 2 4 1 1 2 2 1 1 2 2 2 2 1 2 1 7 2 5 3 1 2 1 1 1 1 1 4 1 1 1 1 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "118": {
+  "E": 847,
+  "runs": "3 1 2 1 6 1 4 1 2 1 2 2 1 2 3 4 1 1 1 2 1 1 1 1 3 1 4 1 1 1 3 2 1 5 1 1 3 1 6 5 1 1 2 1 2 3 2 3 3 1 1 3 1 1 1 1 3 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "119": {
+  "E": 835,
+  "runs": "3 1 2 1 6 1 4 1 2 1 2 2 1 2 3 4 1 1 1 2 1 1 1 1 3 1 4 1 1 1 3 2 1 5 1 1 3 1 6 5 1 1 2 1 2 3 2 3 3 1 1 3 1 1 1 1 3 3 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "120": {
+  "E": 872,
+  "runs": "9 1 1 9 1 1 3 4 2 1 1 3 2 1 2 3 1 1 2 1 2 1 2 2 3 2 2 1 2 2 3 3 4 1 2 3 2 1 4 2 1 1 2 1 4 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "121": {
+  "E": 844,
+  "runs": "9 1 1 9 1 1 3 4 2 1 1 3 2 1 2 3 1 1 2 1 2 1 2 2 3 2 2 1 2 2 3 3 4 1 2 3 2 1 4 2 1 1 2 1 4 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "122": {
+  "E": 885,
+  "runs": "9 1 1 9 1 1 3 4 2 1 1 3 2 1 2 3 1 1 2 1 2 1 2 2 3 2 2 1 2 2 3 3 4 1 2 3 2 1 4 2 1 1 2 1 4 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "123": {
+  "E": 893,
+  "runs": "2 2 1 2 2 1 1 3 1 1 3 1 1 2 5 3 3 1 1 2 3 1 6 2 1 1 1 1 1 2 1 1 1 1 6 7 2 1 1 1 1 3 1 2 4 1 2 1 2 1 1 1 2 4 1 4 1 4 2 3 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "124": {
+  "E": 922,
+  "runs": "1 2 2 1 2 2 1 1 3 1 1 3 1 1 2 5 3 3 1 1 2 3 1 6 2 1 1 1 1 1 2 1 1 1 1 6 7 2 1 1 1 1 3 1 2 4 1 2 1 2 1 1 1 2 4 1 4 1 4 2 3 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "125": {
+  "E": 846,
+  "runs": "3 3 4 4 1 1 1 1 1 4 2 3 1 1 1 1 8 2 3 3 1 4 1 1 3 2 2 2 2 2 1 4 1 1 3 1 2 1 2 2 1 1 1 1 1 1 6 1 2 2 1 1 7 1 1 2 1 1 2 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "126": {
+  "E": 875,
+  "runs": "4 3 4 4 1 1 1 1 1 4 2 3 1 1 1 1 8 2 3 3 1 4 1 1 3 2 2 2 2 2 1 4 1 1 3 1 2 1 2 2 1 1 1 1 1 1 6 1 2 2 1 1 7 1 1 2 1 1 2 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "127": {
+  "E": 887,
+  "runs": "5 3 2 3 1 3 2 6 3 2 8 4 1 3 3 4 2 1 1 5 1 3 1 1 1 4 2 1 1 2 1 2 1 3 1 1 2 1 1 1 1 1 1 2 2 1 2 1 1 1 1 2 2 1 3 1 2 2 1 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "128": {
+  "E": 932,
+  "runs": "5 3 2 3 1 3 2 6 3 2 8 4 1 3 3 4 2 1 1 5 1 3 1 1 1 4 2 1 1 2 1 2 1 3 1 1 2 1 1 1 1 1 1 2 2 1 2 1 1 1 1 2 2 1 3 1 2 2 1 2 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "129": {
+  "E": 920,
+  "runs": "3 3 2 3 5 3 2 3 2 2 3 2 1 1 1 4 7 1 10 1 1 1 2 1 3 5 1 1 1 1 1 1 1 1 3 1 1 1 1 1 2 1 1 5 2 1 2 2 2 1 2 2 1 2 1 1 1 2 1 2 2 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "130": {
+  "E": 945,
+  "runs": "4 3 2 3 5 3 2 3 2 2 3 2 1 1 1 4 7 1 10 1 1 1 2 1 3 5 1 1 1 1 1 1 1 1 3 1 1 1 1 1 2 1 1 5 2 1 2 2 2 1 2 2 1 2 1 1 1 2 1 2 2 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "131": {
+  "E": 913,
+  "runs": "6 3 6 3 11 3 2 3 1 3 2 3 3 4 2 3 3 1 2 1 3 3 1 2 1 2 2 1 1 2 1 2 1 2 2 1 3 1 2 2 1 2 1 1 1 1 1 1 1 1 1 2 1 2 1 1 1 1 2 1 2 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "132": {
+  "E": 1014,
+  "runs": "6 3 6 3 11 3 2 3 1 3 2 3 3 4 2 3 3 1 2 1 3 3 1 2 1 2 2 1 1 2 1 2 1 2 2 1 3 1 2 2 1 2 1 1 1 1 1 1 1 1 1 2 1 2 1 1 1 1 2 1 2 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "133": {
+  "E": 1010,
+  "runs": "4 2 2 1 10 1 1 2 5 1 1 3 2 2 2 1 1 5 1 1 4 3 3 3 1 2 1 1 4 3 1 2 1 2 1 2 1 1 4 1 1 1 4 2 2 2 1 4 1 1 1 2 4 1 1 1 1 1 1 1 1 3 2 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "134": {
+  "E": 1063,
+  "runs": "7 3 2 2 3 2 2 7 5 5 1 1 1 5 1 2 4 1 2 1 2 1 4 2 2 2 1 1 3 3 3 1 1 2 3 1 1 1 5 1 1 1 2 1 1 1 2 1 1 1 1 1 2 2 2 1 2 2 2 1 2 1 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "135": {
+  "E": 1027,
+  "runs": "2 1 1 1 1 1 2 1 2 2 2 1 2 2 2 1 1 1 1 1 2 1 1 1 2 1 1 1 5 1 1 1 3 2 1 1 3 3 3 1 1 2 2 2 4 1 2 1 2 1 4 2 1 5 1 1 1 5 5 7 2 2 3 2 2 3 7 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "136": {
+  "E": 1076,
+  "runs": "2 1 1 2 1 1 1 2 1 1 1 1 2 1 1 1 1 1 2 2 2 2 2 1 2 1 4 1 2 1 1 2 2 1 1 2 3 1 1 1 1 1 1 1 1 1 1 2 12 1 2 4 2 4 3 1 1 3 3 2 2 2 2 7 6 5 4 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "137": {
+  "E": 1052,
+  "runs": "1 2 1 1 2 1 1 1 2 1 1 1 1 2 1 1 1 1 1 2 2 2 2 2 1 2 1 4 1 2 1 1 2 2 1 1 2 3 1 1 1 1 1 1 1 1 1 1 2 12 1 2 4 2 4 3 1 1 3 3 2 2 2 2 7 6 5 4 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "138": {
+  "E": 1117,
+  "runs": "3 5 13 3 5 9 2 2 1 1 2 2 3 6 2 2 2 1 1 1 2 2 2 5 2 2 2 1 1 1 1 2 1 2 2 4 2 2 1 1 1 1 1 1 1 2 1 1 1 2 1 2 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "139": {
+  "E": 1133,
+  "runs": "14 1 2 1 1 1 1 2 1 3 1 2 3 1 2 1 2 3 2 1 1 2 2 1 2 1 1 3 2 1 1 1 2 4 2 1 1 2 5 2 1 4 3 2 4 2 1 2 3 3 1 2 3 1 3 6 3 1 1 1 1 1 1 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "140": {
+  "E": 1178,
+  "runs": "8 7 7 1 2 1 2 1 1 2 1 4 1 2 1 4 1 4 2 3 1 1 2 2 3 3 2 2 2 2 1 2 1 2 2 4 1 2 2 1 1 3 1 1 3 3 1 1 3 4 3 3 1 1 1 1 1 2 1 1 1 1 1 2 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "141": {
+  "E": 1126,
+  "runs": "8 7 7 1 2 1 2 1 1 2 1 4 1 2 1 4 1 4 2 3 1 1 2 2 3 3 2 2 2 2 1 2 1 2 2 4 1 2 2 1 1 3 1 1 3 3 1 1 3 4 3 3 1 1 1 1 1 2 1 1 1 1 1 2 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "142": {
+  "E": 1235,
+  "runs": "2 2 3 2 2 3 1 2 1 1 1 2 1 4 1 4 1 1 1 8 1 2 4 1 1 1 2 4 2 1 5 1 1 1 2 5 1 1 1 3 2 1 1 2 5 1 1 2 3 1 1 1 1 1 1 5 1 1 3 1 1 3 5 3 1 2 2 2 1 2 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "144": {
+  "E": 1248,
+  "runs": "6 2 6 5 1 2 1 8 3 2 1 2 2 2 1 1 1 2 1 5 4 1 1 1 2 3 1 4 2 2 1 1 3 1 2 5 1 1 2 1 1 1 3 5 2 2 3 2 1 2 1 1 1 1 1 1 3 3 1 1 1 2 1 1 1 1 2 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "145": {
+  "E": 1208,
+  "runs": "2 2 1 2 2 1 1 2 1 2 4 1 1 5 5 2 1 2 1 1 7 1 1 2 2 3 2 1 3 1 1 1 1 1 1 1 1 3 2 1 10 1 3 2 1 2 2 4 1 1 1 1 1 4 3 2 1 1 1 2 1 1 1 4 1 1 2 3 4 2 3 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "146": {
+  "E": 1273,
+  "runs": "16 8 2 1 4 4 1 2 3 2 1 1 2 3 3 2 1 2 1 1 2 1 1 2 1 2 2 2 2 2 2 3 4 4 3 2 1 2 1 2 4 2 1 2 3 1 1 2 1 1 3 2 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "147": {
+  "E": 1265,
+  "runs": "5 4 7 6 1 5 1 4 1 5 1 3 2 2 2 1 1 1 2 4 2 1 1 2 2 2 2 2 1 3 2 2 2 2 4 2 1 1 2 5 2 2 2 1 3 1 1 1 3 1 1 3 1 1 1 3 1 1 1 1 2 1 1 1 1 1 2 1 1 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "148": {
+  "E": 1298,
+  "runs": "8 15 3 2 1 2 1 4 3 2 1 2 3 2 2 4 5 2 1 2 2 2 1 1 4 1 1 4 2 2 3 2 1 1 1 2 1 1 2 2 2 1 2 3 2 1 2 1 1 3 3 2 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "149": {
+  "E": 1218,
+  "runs": "8 15 3 2 1 2 1 4 3 2 1 2 3 2 2 4 5 2 1 2 2 2 1 1 4 1 1 4 2 2 3 2 1 1 1 2 1 1 2 2 2 1 2 3 2 1 2 1 1 3 3 2 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "150": {
+  "E": 1279,
+  "runs": "4 3 3 3 3 3 4 1 1 1 1 1 2 1 1 3 2 1 2 2 2 1 3 1 2 1 1 1 1 1 7 2 6 5 1 1 1 2 1 1 1 1 2 2 1 1 1 1 1 7 3 1 3 2 2 3 2 1 4 7 1 1 2 1 2 1 2 1 2 1 2 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "152": {
+  "E": 1388,
+  "runs": "4 3 3 3 3 3 4 1 1 1 1 1 2 1 1 3 2 1 2 2 2 1 3 1 2 1 1 1 1 1 7 2 6 5 1 1 1 2 1 1 1 1 2 2 1 1 1 1 1 7 3 1 3 2 2 3 2 1 4 7 1 1 2 1 2 1 2 1 2 1 2 1 2 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "153": {
+  "E": 1340,
+  "runs": "4 1 4 1 1 4 1 4 1 1 4 1 4 2 3 1 1 3 3 3 3 1 1 1 1 4 3 2 3 1 2 3 1 1 3 1 4 1 2 3 1 2 2 1 2 1 1 6 1 2 1 2 1 2 1 4 1 2 2 1 1 3 1 1 4 1 1 3 1 1 4 1 1 3 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "154": {
+  "E": 1429,
+  "runs": "7 2 3 4 1 5 4 2 3 1 1 1 5 3 1 1 1 1 2 3 2 1 1 1 2 2 1 4 1 1 1 1 2 1 2 2 2 2 2 3 6 1 1 3 2 5 2 1 2 6 1 2 1 1 1 5 1 2 2 1 1 2 1 1 1 3 1 1 2 1 2 2 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "155": {
+  "E": 1437,
+  "runs": "3 1 1 2 2 1 1 3 1 1 3 1 2 2 1 1 2 5 3 1 3 1 3 1 1 4 3 1 4 1 1 2 3 2 1 1 1 1 1 1 2 1 1 4 8 2 1 2 4 1 1 3 1 2 1 1 4 1 3 1 3 1 2 1 1 1 2 4 2 3 1 4 1 4 2 4 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "156": {
+  "E": 1438,
+  "runs": "7 1 1 2 1 4 1 2 2 1 2 1 8 2 1 1 2 1 2 1 1 1 3 6 2 1 3 2 1 2 2 1 2 2 5 1 3 1 1 1 2 2 3 2 3 2 1 3 2 1 1 1 1 2 1 5 3 4 2 1 1 1 1 1 1 3 3 2 3 1 1 3 4 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "157": {
+  "E": 1366,
+  "runs": "5 5 2 9 5 5 2 5 3 3 10 2 2 2 1 2 4 2 2 3 1 1 1 1 6 1 2 2 2 1 1 2 3 2 2 2 1 1 1 1 1 1 1 1 2 1 2 1 2 1 1 1 2 2 1 1 1 2 1 1 1 2 1 1 1 1 1 1 1 2 2 1 1 1 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "158": {
+  "E": 1467,
+  "runs": "6 5 2 9 5 5 2 5 3 3 10 2 2 2 1 2 4 2 2 3 1 1 1 1 6 1 2 2 2 1 1 2 3 2 2 2 1 1 1 1 1 1 1 1 2 1 2 1 2 1 1 1 2 2 1 1 1 2 1 1 1 2 1 1 1 1 1 1 1 2 2 1 1 1 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "159": {
+  "E": 1439,
+  "runs": "5 1 1 2 1 2 6 1 2 1 2 2 2 1 2 1 9 7 1 2 1 4 1 2 4 1 1 2 3 3 2 1 2 1 3 3 2 1 2 1 2 4 1 1 2 3 1 1 3 3 1 1 1 1 1 2 1 1 1 1 1 1 1 3 3 2 2 3 3 1 1 1 1 2 3 4 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "160": {
+  "E": 1504,
+  "runs": "6 1 1 2 1 2 6 1 2 1 2 2 2 1 2 1 9 7 1 2 1 4 1 2 4 1 1 2 3 3 2 1 2 1 3 3 2 1 2 1 2 4 1 1 2 3 1 1 3 3 1 1 1 1 1 2 1 1 1 1 1 1 1 3 3 2 2 3 3 1 1 1 1 2 3 4 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "161": {
+  "E": 1520,
+  "runs": "2 2 2 1 1 1 3 1 1 1 1 1 1 1 2 1 1 1 1 2 2 1 1 1 3 2 2 1 1 2 1 2 1 1 2 1 2 1 1 1 1 3 2 1 1 1 2 1 1 1 1 1 3 2 2 2 2 2 2 1 7 5 2 1 6 3 4 3 4 2 2 1 5 2 6 9 1 5 2 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "162": {
+  "E": 1585,
+  "runs": "4 3 2 3 2 1 2 3 3 3 2 1 1 1 1 3 1 1 4 1 1 2 1 1 1 1 3 3 1 3 1 1 1 1 1 1 3 4 1 1 1 1 3 2 2 1 6 1 1 2 1 8 1 3 1 2 1 6 4 1 1 4 1 6 2 1 2 1 2 1 2 3 2 1 2 2 1 2 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "163": {
+  "E": 1589,
+  "runs": "4 3 2 3 2 1 2 3 3 3 2 1 1 1 1 3 1 1 4 1 1 2 1 1 1 1 3 3 1 3 1 1 1 1 1 1 3 4 1 1 1 1 3 2 2 1 6 1 1 2 1 8 1 3 1 2 1 6 4 1 1 4 1 6 2 1 2 1 2 1 2 3 2 1 2 2 1 2 1 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "164": {
+  "E": 1594,
+  "runs": "2 4 3 2 3 2 1 2 3 3 3 2 1 1 1 1 3 1 1 4 1 1 2 1 1 1 1 3 3 1 3 1 1 1 1 1 1 3 4 1 1 1 1 3 2 2 1 6 1 1 2 1 8 1 3 1 2 1 6 4 1 1 4 1 6 2 1 2 1 2 1 2 3 2 1 2 2 1 2 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "165": {
+  "E": 1474,
+  "runs": "1 1 7 3 2 6 4 1 1 1 4 4 1 3 2 3 2 1 2 3 2 3 3 4 1 8 2 3 1 4 1 1 3 1 2 2 1 1 1 1 1 1 3 1 1 2 1 2 1 2 2 1 2 3 2 1 2 2 1 3 1 1 2 1 1 5 1 1 2 1 1 1 1 2 2 1 2 1 1 1 1 1 3",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "166": {
+  "E": 1591,
+  "runs": "1 1 7 3 2 6 4 1 1 1 4 4 1 3 2 3 2 1 2 3 2 3 3 4 1 8 2 3 1 4 1 1 3 1 2 2 1 1 1 1 1 1 3 1 1 2 1 2 1 2 2 1 2 3 2 1 2 2 1 3 1 1 2 1 1 5 1 1 2 1 1 1 1 2 2 1 2 1 1 1 1 1 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "167": {
+  "E": 1675,
+  "runs": "2 1 1 1 1 1 1 1 1 1 2 2 2 1 1 1 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 2 4 2 1 2 5 3 2 1 3 2 1 1 2 2 2 1 1 1 2 1 4 1 1 3 5 2 2 4 2 1 3 2 1 2 1 1 1 2 3 2 1 1 2 6 1 2 4 11 2 2 11 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "168": {
+  "E": 1724,
+  "runs": "3 1 1 3 1 1 1 1 1 1 1 1 1 1 4 2 2 7 1 1 4 2 2 1 2 4 2 1 2 3 1 2 3 3 2 3 4 5 2 1 3 2 1 1 1 2 1 1 2 1 2 2 1 2 1 2 3 1 2 3 2 1 1 2 3 2 2 1 1 4 1 1 1 1 1 2 2 2 1 1 12 1 4 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "169": {
+  "E": 1684,
+  "runs": "3 1 1 3 1 1 1 1 1 1 1 1 1 1 4 2 2 7 1 1 4 2 2 1 2 4 2 1 2 3 1 2 3 3 2 3 4 5 2 1 3 2 1 1 1 2 1 1 2 1 2 2 1 2 1 2 3 1 2 3 2 1 1 2 3 2 2 1 1 4 1 1 1 1 1 2 2 2 1 1 12 1 4 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "170": {
+  "E": 1773,
+  "runs": "4 1 1 3 1 1 1 1 1 1 1 1 1 1 4 2 2 7 1 1 4 2 2 1 2 4 2 1 2 3 1 2 3 3 2 3 4 5 2 1 3 2 1 1 1 2 1 1 2 1 2 2 1 2 1 2 3 1 2 3 2 1 1 2 3 2 2 1 1 4 1 1 1 1 1 2 2 2 1 1 12 1 4 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "171": {
+  "E": 1829,
+  "runs": "3 5 8 2 1 2 8 2 1 2 2 4 2 1 2 2 3 2 7 1 6 5 2 3 1 1 1 1 3 1 1 4 1 6 1 2 2 1 1 1 2 1 1 1 1 3 1 1 1 1 1 2 2 1 2 2 3 2 1 1 2 2 3 2 1 1 1 1 1 1 2 3 2 1 1 1 1 1 1 2 1 1 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "172": {
+  "E": 1902,
+  "runs": "5 3 2 4 3 2 1 1 2 2 3 1 1 1 1 1 1 1 1 3 1 1 1 1 1 2 1 1 4 1 4 6 2 1 2 1 3 5 1 2 3 2 2 2 2 1 2 3 1 1 1 2 1 3 3 2 1 1 1 1 2 1 1 3 1 1 4 7 1 10 1 2 2 4 2 1 2 1 1 2 2 1 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "173": {
+  "E": 1814,
+  "runs": "4 1 8 2 7 5 1 2 1 1 1 1 5 4 7 2 1 1 1 3 2 1 1 2 2 1 1 1 2 2 2 3 2 3 1 2 2 3 1 2 2 1 2 2 2 5 2 4 2 1 5 2 1 1 1 1 1 2 1 1 2 1 1 1 6 3 1 1 1 2 1 1 1 1 1 2 2 1 1 1 1 1 1 3 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "174": {
+  "E": 1907,
+  "runs": "5 1 8 2 7 5 1 2 1 1 1 1 5 4 7 2 1 1 1 3 2 1 1 2 2 1 1 1 2 2 2 3 2 3 1 2 2 3 1 2 2 1 2 2 2 5 2 4 2 1 5 2 1 1 1 1 1 2 1 1 2 1 1 1 6 3 1 1 1 2 1 1 1 1 1 2 2 1 1 1 1 1 1 3 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "175": {
+  "E": 1903,
+  "runs": "2 1 1 3 1 2 1 2 4 1 1 3 1 2 1 2 3 2 1 1 3 1 2 1 2 1 1 2 5 5 1 4 3 1 2 5 1 8 2 3 1 2 2 1 1 1 1 1 1 3 1 1 1 2 3 1 2 1 1 3 1 1 1 2 1 1 1 2 4 3 3 1 4 2 1 2 3 3 1 4 1 1 2 3 3 1 4 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "176": {
+  "E": 1976,
+  "runs": "5 5 5 5 2 2 1 2 2 1 2 2 5 3 3 3 1 1 1 5 1 2 2 1 6 3 1 5 3 1 3 1 2 2 3 1 3 1 2 1 1 1 3 1 2 1 1 1 1 3 2 3 1 1 1 5 1 2 1 2 1 2 1 1 1 2 2 3 2 3 2 2 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "177": {
+  "E": 1960,
+  "runs": "2 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1 2 2 3 2 3 2 2 1 1 1 2 1 2 1 2 1 5 1 1 1 3 2 3 1 1 1 1 2 1 3 1 1 1 2 1 3 1 3 2 2 1 3 1 3 5 1 3 6 1 2 2 1 5 1 1 1 3 3 3 5 2 2 1 2 2 1 2 2 5 5 5 5 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "178": {
+  "E": 2009,
+  "runs": "2 1 1 1 2 1 1 1 2 1 1 1 2 1 1 1 2 2 3 2 3 2 2 1 1 1 2 1 2 1 2 1 5 1 1 1 3 2 3 1 1 1 1 2 1 3 1 1 1 2 1 3 1 3 2 2 1 3 1 3 5 1 3 6 1 2 2 1 5 1 1 1 3 3 3 5 2 2 1 2 2 1 2 2 5 5 5 5 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "179": {
+  "E": 2033,
+  "runs": "4 5 6 5 5 2 5 2 5 3 3 1 8 3 1 3 1 1 3 1 4 3 1 1 1 3 3 2 2 3 1 2 2 2 1 2 1 5 1 2 1 1 3 1 4 1 3 1 2 1 1 1 1 1 1 3 1 2 1 2 1 1 1 2 2 1 1 1 2 2 1 1 1 2 1 1 1 2 1 1 1 1 2 1 1 1 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "180": {
+  "E": 2050,
+  "runs": "4 2 3 2 3 7 14 4 2 1 5 2 3 2 6 3 3 4 1 1 2 6 1 1 1 2 2 2 2 2 2 2 5 1 1 1 1 2 4 1 1 2 1 2 1 2 1 1 1 1 2 2 1 2 2 1 1 1 3 2 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 2 1 2 2 1 2 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "181": {
+  "E": 2034,
+  "runs": "4 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "182": {
+  "E": 2079,
+  "runs": "5 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "183": {
+  "E": 2123,
+  "runs": "5 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "184": {
+  "E": 2196,
+  "runs": "4 5 7 1 3 1 4 5 1 1 2 2 3 2 2 2 1 5 1 4 5 3 2 2 1 2 5 5 1 3 1 1 1 2 2 5 1 3 1 1 1 2 1 1 1 2 3 2 2 1 2 1 1 1 2 1 1 3 1 1 1 3 2 2 2 1 2 2 4 1 1 1 2 1 1 3 1 3 1 1 1 1 1 2 1 1 1 2 1 1 1 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "185": {
+  "E": 2220,
+  "runs": "2 2 2 1 2 1 2 16 1 2 1 1 2 1 2 1 2 5 1 2 4 6 5 2 1 2 1 3 2 2 1 1 4 1 2 2 1 4 1 1 3 2 3 1 1 4 2 2 1 3 3 2 1 1 1 2 1 1 1 1 2 1 1 2 3 1 1 1 2 3 3 4 3 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 3 3 2 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "186": {
+  "E": 2293,
+  "runs": "8 2 7 2 2 7 3 1 4 2 1 8 1 2 3 4 4 3 1 1 2 1 1 2 1 3 2 5 1 4 2 2 2 2 2 2 1 1 3 1 1 1 2 2 1 3 4 4 1 2 1 1 2 1 1 2 1 2 3 1 1 1 1 1 1 3 2 1 1 3 1 2 1 1 1 1 1 2 2 2 1 1 1 1 1 2 2 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "187": {
+  "E": 2317,
+  "runs": "2 4 1 1 1 1 1 1 2 1 1 1 2 3 3 2 2 4 1 1 1 1 4 1 1 1 2 1 2 1 3 3 1 3 1 1 1 1 3 1 1 1 2 1 3 2 4 4 3 2 1 2 3 2 1 2 1 1 2 1 1 2 2 1 3 5 1 6 1 3 1 2 1 3 3 5 1 1 6 1 1 2 2 2 1 2 1 2 5 8 1 1 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "189": {
+  "E": 2350,
+  "runs": "2 2 1 1 1 1 1 2 1 2 2 1 2 1 3 1 2 1 3 2 1 2 1 1 2 1 1 2 5 1 1 1 1 4 3 2 1 1 1 1 5 2 5 1 3 3 1 1 3 2 1 3 1 3 2 1 4 1 2 1 3 1 1 1 2 2 1 1 1 6 2 1 2 1 1 6 1 1 1 2 4 4 3 2 1 3 3 1 3 3 2 3 7 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "191": {
+  "E": 2351,
+  "runs": "3 3 3 4 3 2 3 1 3 2 3 4 1 1 1 2 1 1 1 1 2 1 1 1 1 2 3 2 2 1 3 4 1 9 4 1 7 1 1 1 3 1 3 1 5 1 1 1 1 1 3 1 1 2 1 1 1 1 1 1 1 3 1 1 2 1 3 2 2 1 2 6 6 5 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 2 1 2 1 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "192": {
+  "E": 2364,
+  "runs": "3 3 3 4 3 2 3 1 3 2 3 4 1 1 1 2 1 1 1 1 2 1 1 1 1 2 3 2 2 1 3 4 1 9 4 1 7 1 1 1 3 1 3 1 5 1 1 1 1 1 3 1 1 2 1 1 1 1 1 1 1 3 1 1 2 1 3 2 2 1 2 6 6 5 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 2 1 2 1 2 1 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "193": {
+  "E": 2376,
+  "runs": "2 1 2 1 2 1 2 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 5 6 6 2 1 2 2 3 1 2 1 1 3 1 1 1 1 1 1 1 2 1 1 3 1 1 1 1 1 5 1 3 1 3 1 1 1 7 1 4 9 1 4 3 1 2 2 3 2 1 1 1 1 2 1 1 1 1 2 1 1 1 4 3 2 3 1 3 2 3 4 3 3 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "194": {
+  "E": 2449,
+  "runs": "2 1 2 1 2 1 2 1 1 2 1 2 2 1 3 1 2 2 1 2 1 1 5 6 6 2 1 2 2 3 1 2 1 1 3 1 1 1 1 1 1 1 2 1 1 3 1 1 1 1 1 5 1 3 1 3 1 1 1 7 1 4 9 1 4 3 1 2 2 3 2 1 1 1 1 2 1 1 1 1 2 1 1 1 4 3 2 3 1 3 2 3 4 3 3 3 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "195": {
+  "E": 2505,
+  "runs": "2 1 4 1 1 2 1 1 1 2 2 4 2 3 2 2 1 1 2 2 4 1 2 1 1 11 1 2 4 1 1 1 1 2 1 1 1 2 2 2 3 1 2 1 6 3 1 1 4 1 2 1 1 1 1 3 3 1 2 2 2 5 6 1 1 2 3 1 1 1 1 1 1 1 1 1 4 3 1 1 2 2 4 2 2 1 2 2 1 1 2 2 5 4 1 1 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "197": {
+  "E": 2594,
+  "runs": "8 8 5 2 6 5 2 4 4 4 11 1 4 1 4 2 2 2 1 1 2 2 1 1 3 2 2 2 2 1 4 1 1 3 2 2 2 2 1 4 2 4 2 2 2 1 1 3 1 1 3 1 1 1 1 1 1 1 1 1 2 1 1 2 1 1 2 1 1 2 2 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "198": {
+  "E": 2615,
+  "runs": "8 8 5 2 6 5 2 4 4 4 11 1 4 1 4 2 2 2 1 1 2 2 1 1 3 2 2 2 2 1 4 1 1 3 2 2 2 2 1 4 2 4 2 2 2 1 1 3 1 1 3 1 1 1 1 1 1 1 1 1 2 1 1 2 1 1 2 1 1 2 2 1 1 1 2 1 1 1 1 2 2 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "199": {
+  "E": 2611,
+  "runs": "3 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "200": {
+  "E": 2676,
+  "runs": "3 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "201": {
+  "E": 2684,
+  "runs": "3 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "202": {
+  "E": 2765,
+  "runs": "4 2 3 1 1 1 4 1 9 1 3 2 1 1 1 1 1 2 4 2 2 6 1 3 2 1 2 1 1 2 1 1 1 2 4 1 1 1 2 1 1 5 2 2 3 2 1 4 2 1 1 3 2 1 2 2 2 1 1 1 4 5 1 1 2 5 4 3 2 1 3 1 1 1 1 2 2 2 1 1 2 7 2 1 3 1 1 1 1 1 1 1 3 1 1 5 1 2 2 1 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "203": {
+  "E": 2725,
+  "runs": "2 2 5 2 2 5 2 2 2 4 3 2 3 5 4 4 1 1 1 1 5 3 2 1 2 1 1 1 7 1 1 3 1 6 1 2 1 1 1 1 1 1 1 3 2 1 9 3 1 1 1 1 3 1 4 1 1 1 1 1 5 3 2 1 2 1 1 1 6 1 1 2 1 1 2 1 1 1 2 1 2 2 1 2 1 1 2 2 2 2 1 1 1 2 2 2 1 1 1 2 2 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "219": {
+  "E": 3325,
+  "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 2",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "220": {
+  "E": 3450,
+  "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 3",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "221": {
+  "E": 3382,
+  "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 3 1",
+  "source": "best known, Knauer's merit factor table"
+ },
+ "222": {
+  "E": 3499,
+  "runs": "2 1 2 4 8 1 2 4 8 1 7 4 3 1 4 2 1 5 2 1 2 4 1 1 1 4 2 1 1 2 3 1 1 1 6 3 1 3 1 2 2 1 2 2 2 3 2 3 1 3 1 2 1 1 1 1 5 1 2 4 2 1 1 5 1 1 2 3 2 1 1 1 3 2 1 1 3 1 2 1 1 2 1 1 1 1 1 3 1 1 1 1 1 1 2 1 1 2 3 1 1 1 1 1 1 2 1 1 2 3 2",
+  "source": "best known, Knauer's merit factor table"
  }
 }

@@ -1,39 +1,31 @@
-"""Drivers for the exhaustive searches of the paper.
+"""Driver for the exhaustive search of the paper.
 
-general_search(N): no binary sequence of length N has energy below the best known value (the general search,
-src/general_gpu3.py). skew_search(N): no skew-symmetric sequence of odd length N has energy below the best known
-skew-symmetric value (src/skew_bits.py). Both write their progress to a file after every chunk (general) or part
-(skew) and resume from it, so a search interrupted by a lost session continues where it stopped.
+general_search(N): no binary sequence of length N has energy below the target value in data/best-known.json, so that
+value, attained by the sequence stored with it, is the minimum. Progress is written to a file after every chunk, and a
+rerun resumes from it, so a search interrupted by a lost session continues where it stopped.
 
-The general code in src/ is byte-identical to that of the paper's scaling series (N = 40-66), the skew-symmetric code
-to that of the N = 121 and 125 searches (see MANIFEST.sha256). record(), _locate() and _energy_rows() below are
-copied from the driver of the paper's general runs; the only change is the on_chunk progress hook.
+The code in src/ is byte-identical to that of the paper's scaling series (N = 40-66; see MANIFEST.sha256). record(),
+_locate() and _energy_rows() below are copied from the driver of the paper's runs; the only change is the on_chunk
+progress hook.
 """
 import json
-import os
 import sys
-import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
-os.environ.setdefault("LABS_SKEW_SO", str(ROOT / "build" / "skew_bb.so"))
 
 BEST = json.loads((ROOT / "data" / "best-known.json").read_text())
 GENERAL_OPTIONS = json.loads((ROOT / "data" / "general-options.json").read_text())
 
-# Settings of the published runs.
-GENERAL_RANGE = (40, 97)      # the kernel accepts N <= 97; the published searches are N = 40 .. 71
-SKEW_RANGE = (63, 127)        # odd N; the kernel accepts 63 <= N <= 127
-SKEW_D0, SKEW_D1, SKEW_PARTS = 22, 30, 60
+GENERAL_RANGE = (40, 97)      # the kernel accepts N <= 97; the paper's searches are N = 40 .. 71
 
 
-def best_known(N: int, skew: bool = False) -> dict:
-    """The best known energy at length N (general or skew-symmetric) and where it comes from."""
-    table = BEST["skew" if skew else "general"]
-    if str(N) not in table:
-        raise ValueError(f"no best known {'skew-symmetric ' if skew else ''}energy for N = {N} in data/best-known.json")
-    return table[str(N)]
+def best_known(N: int) -> dict:
+    """The target energy at length N, with a sequence attaining it (as run lengths) and its source."""
+    if str(N) not in BEST:
+        raise ValueError(f"no target energy for N = {N} in data/best-known.json")
+    return BEST[str(N)]
 
 
 def general_search(N: int, out: str | None = None, best: int | None = None, on_chunk=None) -> dict:
@@ -48,49 +40,6 @@ def general_search(N: int, out: str | None = None, best: int | None = None, on_c
     out = out or f"general-N{N}.json"
     record(out, N=N, best=best, on_chunk=on_chunk, **GENERAL_OPTIONS)
     return json.loads(Path(out).read_text())
-
-
-def skew_search(N: int, out_dir: str | None = None, best: int | None = None, on_part=None) -> dict:
-    """Show that no skew-symmetric sequence of odd length N has energy below `best` (default: the best known
-    skew-symmetric energy), as in the published runs: the depth-22 frontier with s_0 = s_1 = +1, its rows dealt round
-    robin into 60 parts, each deepened to depth 30 and searched with the box bound. One file per part in `out_dir`;
-    parts already there are skipped."""
-    import hashlib
-    import numpy as np
-    import skew
-    import skew_bits
-    lo, hi = SKEW_RANGE
-    if N % 2 == 0 or not lo <= N <= hi:
-        raise ValueError(f"the skew-symmetric search supports odd {lo} <= N <= {hi}")
-    best = best_known(N, skew=True)["E"] if best is None else int(best)
-    d = Path(out_dir or f"skew-N{N}")
-    d.mkdir(parents=True, exist_ok=True)
-    t0 = time.time()
-    F = np.ascontiguousarray(skew.frontier(N, SKEW_D0, best)[:, :SKEW_D0]).astype(np.int8)
-    F = np.ascontiguousarray(F[F[:, 1] == F[:, 0]])
-    sha = hashlib.sha256(F.tobytes()).hexdigest()
-    parts = []
-    for p in range(SKEW_PARTS):
-        f = d / f"part-{p:04d}.json"
-        if f.exists():
-            r = json.loads(f.read_text())
-            if (r["N"], r["best"], r["frontier_sha256"]) != (N, best, sha):
-                raise ValueError(f"{f} is from another search; move {d} away to start afresh")
-        else:
-            S = np.ascontiguousarray(F[p::SKEW_PARTS])
-            D = skew_bits.deepen(N, best, S, SKEW_D1)
-            r = skew_bits.run_box(N, best, SKEW_D1, front=D, alt=False)
-            r.update({"part": p, "parts": SKEW_PARTS, "d0": SKEW_D0, "d1": SKEW_D1, "frontier_rows": len(F),
-                      "frontier_sha256": sha, "rows": len(S), "kept_d1": len(D),
-                      "ok": r["hits"] == 0 and r["found"] == best})
-            f.write_text(json.dumps(r, indent=1))
-        parts.append(r)
-        if on_part is not None:
-            on_part(r, parts)
-    return {"N": N, "best": best, "estar": parts[0]["estar"], "complete": len(parts) == SKEW_PARTS,
-            "found": min(r["found"] for r in parts), "hits": sum(r["hits"] for r in parts),
-            "nodes": sum(r["nodes_below"] for r in parts), "gpu_s": sum(r["card_s"] for r in parts),
-            "wall_s": time.time() - t0}
 
 
 # ---- copied from the driver of the published general runs (on_chunk hook added) ----
